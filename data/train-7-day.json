@@ -3,154 +3,154 @@
   "status": "LOCKED",
   "source": "FarmOps API via GitHub Actions",
   "selection_method": "Eligibility rules first, then deterministic 70% VS / 30% Tech Donations ranking; no random component.",
-  "source_week": "2026-11-16 to 2026-11-22",
-  "schedule_week": "2026-11-22 to 2026-11-28",
-  "generated_at": "2026-11-22T09:40:35.838Z",
+  "source_week": "2026-11-23 to 2026-11-29",
+  "schedule_week": "2026-11-29 to 2026-12-05",
+  "generated_at": "2026-11-29T10:13:14.973Z",
   "days": [
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "conductor": {
-        "primary": "JohnnyW1ld",
-        "score": 85.74,
+        "primary": "SpyderBite",
+        "score": 84.01,
         "alternates": [
-          "Drakarys726",
-          "PlotTwisT",
-          "LetBim"
-        ]
-      },
-      "vip": {
-        "primary": "Myosin",
-        "score": 82.36,
-        "alternates": [
-          "Omn Setty",
-          "Rex LS7",
-          "Pourdecisions"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "conductor": {
-        "primary": "Drakarys726",
-        "score": 80.73,
-        "alternates": [
-          "LetBim",
-          "Omn Setty",
-          "Rex LS7"
-        ]
-      },
-      "vip": {
-        "primary": "PlotTwisT",
-        "score": 80.3,
-        "alternates": [
-          "Pourdecisions",
-          "Mil14",
-          "H20MAN"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "conductor": {
-        "primary": "LetBim",
-        "score": 79.16,
-        "alternates": [
-          "Rex LS7",
-          "Pourdecisions",
-          "Mil14"
-        ]
-      },
-      "vip": {
-        "primary": "Omn Setty",
-        "score": 73.32,
-        "alternates": [
-          "H20MAN",
-          "Skiff1980",
-          "DesertPrincessSnaggy"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "conductor": {
-        "primary": "Rex LS7",
-        "score": 73.16,
-        "alternates": [
-          "Mil14",
-          "H20MAN",
-          "Skiff1980"
-        ]
-      },
-      "vip": {
-        "primary": "Pourdecisions",
-        "score": 70.22,
-        "alternates": [
-          "DesertPrincessSnaggy",
-          "Super JuNiOr",
-          "Ember Dragon"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "conductor": {
-        "primary": "Mil14",
-        "score": 69.79,
-        "alternates": [
-          "Skiff1980",
-          "DesertPrincessSnaggy",
-          "Super JuNiOr"
-        ]
-      },
-      "vip": {
-        "primary": "H20MAN",
-        "score": 69.49,
-        "alternates": [
-          "Ember Dragon",
-          "Dragonètte",
-          "SpareParts709"
-        ]
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "conductor": {
-        "primary": "Skiff1980",
-        "score": 68.81,
-        "alternates": [
-          "Super JuNiOr",
-          "Ember Dragon",
-          "Dragonètte"
-        ]
-      },
-      "vip": {
-        "primary": "DesertPrincessSnaggy",
-        "score": 68.22,
-        "alternates": [
-          "SpareParts709",
+          "ElfieBrooke",
           "McDirick",
+          "BeFE"
+        ]
+      },
+      "vip": {
+        "primary": "Just A Fkn Tank",
+        "score": 80.08,
+        "alternates": [
+          "Dalai Bagger",
+          "6 0 2 K",
+          "AchMeddeadterrorist"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "conductor": {
+        "primary": "ElfieBrooke",
+        "score": 78.66,
+        "alternates": [
+          "BeFE",
+          "Dalai Bagger",
+          "6 0 2 K"
+        ]
+      },
+      "vip": {
+        "primary": "McDirick",
+        "score": 68.2,
+        "alternates": [
+          "AchMeddeadterrorist",
+          "Sammy828",
+          "BriVado"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "conductor": {
+        "primary": "BeFE",
+        "score": 66.97,
+        "alternates": [
+          "6 0 2 K",
+          "AchMeddeadterrorist",
+          "Sammy828"
+        ]
+      },
+      "vip": {
+        "primary": "Dalai Bagger",
+        "score": 66.94,
+        "alternates": [
+          "BriVado",
+          "Jancar777",
+          "DrWho10"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "conductor": {
+        "primary": "6 0 2 K",
+        "score": 65.94,
+        "alternates": [
+          "Sammy828",
+          "BriVado",
+          "Jancar777"
+        ]
+      },
+      "vip": {
+        "primary": "AchMeddeadterrorist",
+        "score": 63.29,
+        "alternates": [
+          "DrWho10",
+          "AshℲɒllǝn Angel",
+          "Dolly Dragonfruit"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "conductor": {
+        "primary": "Sammy828",
+        "score": 62.69,
+        "alternates": [
+          "Jancar777",
+          "DrWho10",
+          "AshℲɒllǝn Angel"
+        ]
+      },
+      "vip": {
+        "primary": "BriVado",
+        "score": 61.83,
+        "alternates": [
+          "Dolly Dragonfruit",
+          "Crashley86",
+          "KencityXX"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "conductor": {
+        "primary": "Jancar777",
+        "score": 61.17,
+        "alternates": [
+          "AshℲɒllǝn Angel",
+          "Dolly Dragonfruit",
+          "Crashley86"
+        ]
+      },
+      "vip": {
+        "primary": "DrWho10",
+        "score": 59.62,
+        "alternates": [
+          "KencityXX",
+          "Dragonètte",
           "KConDuneReaper"
         ]
       }
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "conductor": {
-        "primary": "Super JuNiOr",
-        "score": 67.99,
+        "primary": "AshℲɒllǝn Angel",
+        "score": 59.23,
         "alternates": [
-          "Dragonètte",
-          "SpareParts709",
-          "McDirick"
+          "Crashley86",
+          "KencityXX",
+          "Dragonètte"
         ]
       },
       "vip": {
-        "primary": "Ember Dragon",
-        "score": 65.82,
+        "primary": "Dolly Dragonfruit",
+        "score": 58.83,
         "alternates": [
           "KConDuneReaper",
-          "ghostdog203",
-          "JABALLS"
+          "Aro102",
+          "Weeks304"
         ]
       }
     }

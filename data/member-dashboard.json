@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T06:27:43.213Z",
+  "generated_at": "2026-11-29T10:13:14.969Z",
   "source": "FarmOps API",
   "alliance": "Havoc",
   "yesterday_date": "2026-11-28",
@@ -9,7 +9,7 @@
   "members": [
     {
       "name": "6 0 2 K",
-      "power": "131972791",
+      "power": "133254157",
       "thp": null,
       "kills": "728717",
       "hq": null,
@@ -18,7 +18,7 @@
     },
     {
       "name": "AchMeddeadterrorist",
-      "power": "144226499",
+      "power": "144944591",
       "thp": null,
       "kills": "1823728",
       "hq": null,
@@ -27,7 +27,7 @@
     },
     {
       "name": "Archimedes X",
-      "power": "127638883",
+      "power": "127578180",
       "thp": null,
       "kills": "312360",
       "hq": null,
@@ -36,7 +36,7 @@
     },
     {
       "name": "ArmyArmy",
-      "power": "117214647",
+      "power": "117275586",
       "thp": "78700000",
       "kills": "541675",
       "hq": null,
@@ -45,7 +45,7 @@
     },
     {
       "name": "Aro102",
-      "power": "142572224",
+      "power": "142092971",
       "thp": null,
       "kills": "222992",
       "hq": null,
@@ -63,7 +63,7 @@
     },
     {
       "name": "AshℲɒllǝn Angel",
-      "power": "191420478",
+      "power": "192013551",
       "thp": "97638684",
       "kills": "2063406",
       "hq": null,
@@ -72,9 +72,9 @@
     },
     {
       "name": "BeFE",
-      "power": "137138316",
+      "power": "135777585",
       "thp": null,
-      "kills": "8453114",
+      "kills": "8478685",
       "hq": null,
       "yesterdayVs": "7679503",
       "weeklyVs": "120536233"
@@ -90,7 +90,7 @@
     },
     {
       "name": "Big Meat BBQ",
-      "power": "134074118",
+      "power": "135943483",
       "thp": null,
       "kills": "463807",
       "hq": null,
@@ -108,7 +108,7 @@
     },
     {
       "name": "BlindbEar",
-      "power": "124407854",
+      "power": "127296741",
       "thp": null,
       "kills": "765196",
       "hq": null,
@@ -126,7 +126,7 @@
     },
     {
       "name": "BriVado",
-      "power": "173748523",
+      "power": "173448769",
       "thp": "105333758",
       "kills": "4777070",
       "hq": null,
@@ -144,7 +144,7 @@
     },
     {
       "name": "Commandant Chewie",
-      "power": "144565222",
+      "power": "144985606",
       "thp": null,
       "kills": "89157",
       "hq": null,
@@ -153,7 +153,7 @@
     },
     {
       "name": "Commander MDK",
-      "power": "111906151",
+      "power": "111941675",
       "thp": null,
       "kills": "102263",
       "hq": null,
@@ -162,7 +162,7 @@
     },
     {
       "name": "Crashley86",
-      "power": "189976621",
+      "power": "189408406",
       "thp": null,
       "kills": "875931",
       "hq": null,
@@ -171,7 +171,7 @@
     },
     {
       "name": "Dalai Bagger",
-      "power": "144528141",
+      "power": "143816324",
       "thp": null,
       "kills": "2029049",
       "hq": null,
@@ -180,7 +180,7 @@
     },
     {
       "name": "DesertPrincessSnaggy",
-      "power": "158858383",
+      "power": "173040895",
       "thp": "112074535",
       "kills": "8559447",
       "hq": null,
@@ -189,7 +189,7 @@
     },
     {
       "name": "Dolly Dragonfruit",
-      "power": "166369887",
+      "power": "166371787",
       "thp": "61800000",
       "kills": "808311",
       "hq": null,
@@ -198,7 +198,7 @@
     },
     {
       "name": "DrWho10",
-      "power": "230833329",
+      "power": "230837973",
       "thp": "123395993",
       "kills": "1727572",
       "hq": null,
@@ -207,7 +207,7 @@
     },
     {
       "name": "Dragonètte",
-      "power": "194381120",
+      "power": "194381900",
       "thp": "122056586",
       "kills": "3706784",
       "hq": null,
@@ -216,7 +216,7 @@
     },
     {
       "name": "Drakarys726",
-      "power": "128525385",
+      "power": "128895946",
       "thp": null,
       "kills": "1310425",
       "hq": null,
@@ -225,7 +225,7 @@
     },
     {
       "name": "DubleDee",
-      "power": "120323184",
+      "power": "121087035",
       "thp": null,
       "kills": "691846",
       "hq": null,
@@ -243,7 +243,7 @@
     },
     {
       "name": "ElfieBrooke",
-      "power": "173200639",
+      "power": "170888304",
       "thp": null,
       "kills": "3963734",
       "hq": null,
@@ -252,7 +252,7 @@
     },
     {
       "name": "Ember Dragon",
-      "power": "211743172",
+      "power": "214048972",
       "thp": "111738905",
       "kills": "6560586",
       "hq": null,
@@ -261,7 +261,7 @@
     },
     {
       "name": "FIREHEART10",
-      "power": "155065763",
+      "power": "155617508",
       "thp": null,
       "kills": "1471025",
       "hq": null,
@@ -270,7 +270,7 @@
     },
     {
       "name": "GRNDDGR",
-      "power": "140139235",
+      "power": "140247937",
       "thp": "58600000",
       "kills": "394754",
       "hq": null,
@@ -279,7 +279,7 @@
     },
     {
       "name": "General JesterJ",
-      "power": "163458901",
+      "power": "163729381",
       "thp": null,
       "kills": "139895",
       "hq": null,
@@ -288,7 +288,7 @@
     },
     {
       "name": "General dynamite",
-      "power": "103025786",
+      "power": "103033326",
       "thp": null,
       "kills": "363447",
       "hq": null,
@@ -297,7 +297,7 @@
     },
     {
       "name": "Go No Go",
-      "power": "184410490",
+      "power": "184420569",
       "thp": null,
       "kills": "2372697",
       "hq": null,
@@ -306,7 +306,7 @@
     },
     {
       "name": "GoHuskers",
-      "power": "124076508",
+      "power": "122594208",
       "thp": "64000000",
       "kills": "433211",
       "hq": null,
@@ -333,7 +333,7 @@
     },
     {
       "name": "HoneyCakes",
-      "power": "79019329",
+      "power": "79025435",
       "thp": "30200000",
       "kills": "611612",
       "hq": null,
@@ -342,7 +342,7 @@
     },
     {
       "name": "Hybriddom1",
-      "power": "127250118",
+      "power": "127755239",
       "thp": null,
       "kills": "841029",
       "hq": null,
@@ -351,7 +351,7 @@
     },
     {
       "name": "IzyB3",
-      "power": "138092016",
+      "power": "137027604",
       "thp": null,
       "kills": "696596",
       "hq": null,
@@ -369,7 +369,7 @@
     },
     {
       "name": "JacksD7",
-      "power": "142529759",
+      "power": "142565609",
       "thp": null,
       "kills": "492478",
       "hq": null,
@@ -378,7 +378,7 @@
     },
     {
       "name": "Jancar777",
-      "power": "158748694",
+      "power": "158223607",
       "thp": "99062500",
       "kills": "4147753",
       "hq": null,
@@ -405,7 +405,7 @@
     },
     {
       "name": "JudgyJudy",
-      "power": "167030286",
+      "power": "167900040",
       "thp": "98772702",
       "kills": "1358985",
       "hq": null,
@@ -414,7 +414,7 @@
     },
     {
       "name": "Just A Fkn Tank",
-      "power": "161524670",
+      "power": "161563435",
       "thp": null,
       "kills": "583217",
       "hq": null,
@@ -432,7 +432,7 @@
     },
     {
       "name": "Katie1776",
-      "power": "102665828",
+      "power": "102262313",
       "thp": null,
       "kills": "115457",
       "hq": null,
@@ -441,7 +441,7 @@
     },
     {
       "name": "Keetja",
-      "power": "148313261",
+      "power": "150526035",
       "thp": "69000000",
       "kills": "424170",
       "hq": null,
@@ -450,7 +450,7 @@
     },
     {
       "name": "KencityXX",
-      "power": "126111962",
+      "power": "126118328",
       "thp": null,
       "kills": "346478",
       "hq": null,
@@ -459,7 +459,7 @@
     },
     {
       "name": "King Bubbah Jay",
-      "power": "131347127",
+      "power": "132011206",
       "thp": null,
       "kills": "2439288",
       "hq": null,
@@ -513,7 +513,7 @@
     },
     {
       "name": "MJArmy",
-      "power": "165035531",
+      "power": "167279665",
       "thp": null,
       "kills": "265587",
       "hq": null,
@@ -522,7 +522,7 @@
     },
     {
       "name": "Ma7eruix",
-      "power": "130211432",
+      "power": "129561885",
       "thp": null,
       "kills": "2217353",
       "hq": null,
@@ -531,7 +531,7 @@
     },
     {
       "name": "McDirick",
-      "power": "179370552",
+      "power": "183647697",
       "thp": "125740200",
       "kills": "8016002",
       "hq": null,
@@ -540,7 +540,7 @@
     },
     {
       "name": "Mil14",
-      "power": "204500505",
+      "power": "200979219",
       "thp": "120585409",
       "kills": "14842834",
       "hq": null,
@@ -567,7 +567,7 @@
     },
     {
       "name": "Omn Setty",
-      "power": "141374446",
+      "power": "143795370",
       "thp": null,
       "kills": "5918130",
       "hq": null,
@@ -585,7 +585,7 @@
     },
     {
       "name": "Pourdecisions",
-      "power": "171258768",
+      "power": "171368836",
       "thp": null,
       "kills": "168916",
       "hq": null,
@@ -594,7 +594,7 @@
     },
     {
       "name": "Pøison Ivy",
-      "power": "158231378",
+      "power": "158783123",
       "thp": null,
       "kills": "2202449",
       "hq": null,
@@ -603,7 +603,7 @@
     },
     {
       "name": "Rex LS7",
-      "power": "185662159",
+      "power": "184336957",
       "thp": "116203003",
       "kills": "4102332",
       "hq": null,
@@ -612,7 +612,7 @@
     },
     {
       "name": "RockOfTheMarne",
-      "power": "105369602",
+      "power": "105400895",
       "thp": null,
       "kills": "362938",
       "hq": null,
@@ -621,7 +621,7 @@
     },
     {
       "name": "SSStealth",
-      "power": "111713443",
+      "power": "112265188",
       "thp": null,
       "kills": "451652",
       "hq": null,
@@ -630,7 +630,7 @@
     },
     {
       "name": "Sammy828",
-      "power": "152761773",
+      "power": "152942943",
       "thp": null,
       "kills": "1206148",
       "hq": null,
@@ -639,7 +639,7 @@
     },
     {
       "name": "SandFOX",
-      "power": "161423895",
+      "power": "162145281",
       "thp": null,
       "kills": "707277",
       "hq": null,
@@ -648,7 +648,7 @@
     },
     {
       "name": "Sasukitty",
-      "power": "133394179",
+      "power": "134408731",
       "thp": null,
       "kills": "200440",
       "hq": null,
@@ -657,7 +657,7 @@
     },
     {
       "name": "Skiff1980",
-      "power": "164097889",
+      "power": "164041406",
       "thp": "100797329",
       "kills": "2955316",
       "hq": null,
@@ -666,7 +666,7 @@
     },
     {
       "name": "Sniperbird",
-      "power": "120816622",
+      "power": "120727684",
       "thp": "68600000",
       "kills": "798047",
       "hq": null,
@@ -684,7 +684,7 @@
     },
     {
       "name": "SpyderBite",
-      "power": "161608140",
+      "power": "159859026",
       "thp": "104300834",
       "kills": "2523890",
       "hq": null,
@@ -702,7 +702,7 @@
     },
     {
       "name": "Stoked3",
-      "power": "132666380",
+      "power": "133939511",
       "thp": null,
       "kills": "708721",
       "hq": null,
@@ -711,7 +711,7 @@
     },
     {
       "name": "Super JuNiOr",
-      "power": "152267036",
+      "power": "152273998",
       "thp": "77600000",
       "kills": "5393771",
       "hq": null,
@@ -729,7 +729,7 @@
     },
     {
       "name": "The War OWL",
-      "power": "136471480",
+      "power": "136523117",
       "thp": null,
       "kills": "3523042",
       "hq": null,
@@ -738,7 +738,7 @@
     },
     {
       "name": "The real DSA",
-      "power": "224656893",
+      "power": "225042291",
       "thp": "121271334",
       "kills": "3480754",
       "hq": null,
@@ -747,7 +747,7 @@
     },
     {
       "name": "TomRhodes",
-      "power": "165818531",
+      "power": "165992972",
       "thp": null,
       "kills": "302560",
       "hq": null,
@@ -765,7 +765,7 @@
     },
     {
       "name": "TruPtGard",
-      "power": "178705778",
+      "power": "181311517",
       "thp": "114197138",
       "kills": "2218374",
       "hq": null,
@@ -774,7 +774,7 @@
     },
     {
       "name": "VVVVvvvv",
-      "power": "140391298",
+      "power": "141832843",
       "thp": null,
       "kills": "256318",
       "hq": null,
@@ -792,7 +792,7 @@
     },
     {
       "name": "Weeks304",
-      "power": "132511048",
+      "power": "131744546",
       "thp": null,
       "kills": "870318",
       "hq": null,
@@ -819,7 +819,7 @@
     },
     {
       "name": "commanderbigdawg",
-      "power": "162960713",
+      "power": "163251085",
       "thp": null,
       "kills": "118925",
       "hq": null,
@@ -837,7 +837,7 @@
     },
     {
       "name": "ghostdog203",
-      "power": "125941314",
+      "power": "127199375",
       "thp": "60900000",
       "kills": "78854",
       "hq": null,
@@ -855,7 +855,7 @@
     },
     {
       "name": "ssDewm",
-      "power": "151211041",
+      "power": "150800303",
       "thp": "106822935",
       "kills": "2027723",
       "hq": null,
@@ -864,7 +864,7 @@
     },
     {
       "name": "xx Major Oliver xx",
-      "power": "128383111",
+      "power": "129803204",
       "thp": null,
       "kills": "117717",
       "hq": null,
