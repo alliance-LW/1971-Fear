@@ -1,884 +1,884 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T10:13:14.969Z",
+  "generated_at": "2026-11-30T07:08:29.211Z",
   "source": "FarmOps API",
   "alliance": "Havoc",
-  "yesterday_date": "2026-11-28",
-  "vs_week_start": "2026-11-23",
-  "vs_week_end": "2026-11-29",
+  "yesterday_date": "2026-11-29",
+  "vs_week_start": "2026-11-30",
+  "vs_week_end": "2026-12-06",
   "members": [
     {
       "name": "6 0 2 K",
-      "power": "133254157",
+      "power": "131125138",
       "thp": null,
       "kills": "728717",
       "hq": null,
-      "yesterdayVs": "4492880",
-      "weeklyVs": "131708696"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "AchMeddeadterrorist",
-      "power": "144944591",
+      "power": "142845487",
       "thp": null,
       "kills": "1823728",
       "hq": null,
-      "yesterdayVs": "4487550",
-      "weeklyVs": "87733397"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Archimedes X",
-      "power": "127578180",
+      "power": "129578287",
       "thp": null,
       "kills": "312360",
       "hq": null,
-      "yesterdayVs": "4130550",
-      "weeklyVs": "53026207"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "ArmyArmy",
-      "power": "117275586",
+      "power": "118952351",
       "thp": "78700000",
       "kills": "541675",
       "hq": null,
-      "yesterdayVs": "4911000",
-      "weeklyVs": "79763729"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Aro102",
-      "power": "142092971",
+      "power": "142642431",
       "thp": null,
       "kills": "222992",
       "hq": null,
-      "yesterdayVs": "5789249",
-      "weeklyVs": "84520112"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Ashallayn Darkmyr",
-      "power": "143353020",
+      "power": "143320503",
       "thp": null,
       "kills": "596831",
       "hq": null,
-      "yesterdayVs": "4275750",
-      "weeklyVs": "74242883"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "AshℲɒllǝn Angel",
-      "power": "192013551",
+      "power": "188977261",
       "thp": "97638684",
       "kills": "2063406",
       "hq": null,
-      "yesterdayVs": "4885306",
-      "weeklyVs": "115259788"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "BeFE",
-      "power": "135777585",
+      "power": "139612273",
       "thp": null,
-      "kills": "8478685",
+      "kills": "8503226",
       "hq": null,
-      "yesterdayVs": "7679503",
-      "weeklyVs": "120536233"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Big Horse 96",
-      "power": "136002942",
+      "power": "134496539",
       "thp": null,
       "kills": "896223",
       "hq": null,
-      "yesterdayVs": "1911250",
-      "weeklyVs": "47295674"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Big Meat BBQ",
-      "power": "135943483",
+      "power": "137574818",
       "thp": null,
       "kills": "463807",
       "hq": null,
-      "yesterdayVs": "3849522",
-      "weeklyVs": "52887298"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "BlackWidows",
-      "power": "118433599",
+      "power": "118649407",
       "thp": "40800000",
       "kills": "1286932",
       "hq": null,
-      "yesterdayVs": "3416850",
-      "weeklyVs": "37451265"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "BlindbEar",
-      "power": "127296741",
+      "power": "126862210",
       "thp": null,
       "kills": "765196",
       "hq": null,
-      "yesterdayVs": "5364000",
-      "weeklyVs": "68177597"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "BoostedT70",
-      "power": "131225917",
+      "power": "129389962",
       "thp": null,
       "kills": "63796",
       "hq": null,
-      "yesterdayVs": "3152100",
-      "weeklyVs": "84983571"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "BriVado",
-      "power": "173448769",
-      "thp": "105333758",
+      "power": "173911256",
+      "thp": "105477390",
       "kills": "4777070",
       "hq": null,
-      "yesterdayVs": "5628150",
-      "weeklyVs": "74703618"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "CerealKillerrr",
-      "power": "137022402",
+      "power": "136432776",
       "thp": "90989792",
       "kills": "4777754",
       "hq": null,
-      "yesterdayVs": "1167179",
-      "weeklyVs": "5871779"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Commandant Chewie",
-      "power": "144985606",
+      "power": "147403047",
       "thp": null,
       "kills": "89157",
       "hq": null,
-      "yesterdayVs": "4162950",
-      "weeklyVs": "57620896"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Commander MDK",
-      "power": "111941675",
+      "power": "108906166",
       "thp": null,
       "kills": "102263",
       "hq": null,
-      "yesterdayVs": "3104548",
-      "weeklyVs": "62143177"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Crashley86",
-      "power": "189408406",
+      "power": "191318738",
       "thp": null,
       "kills": "875931",
       "hq": null,
-      "yesterdayVs": "3706350",
-      "weeklyVs": "100770442"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Dalai Bagger",
-      "power": "143816324",
+      "power": "150043872",
       "thp": null,
       "kills": "2029049",
       "hq": null,
-      "yesterdayVs": "6600775",
-      "weeklyVs": "133253820"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "DesertPrincessSnaggy",
-      "power": "173040895",
-      "thp": "112074535",
+      "power": "172142894",
+      "thp": "112422016",
       "kills": "8559447",
       "hq": null,
-      "yesterdayVs": "7524759",
-      "weeklyVs": "73404329"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Dolly Dragonfruit",
-      "power": "166371787",
+      "power": "171117038",
       "thp": "61800000",
       "kills": "808311",
       "hq": null,
-      "yesterdayVs": "2978700",
-      "weeklyVs": "116664624"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "DrWho10",
-      "power": "230837973",
-      "thp": "123395993",
+      "power": "226173397",
+      "thp": "123625427",
       "kills": "1727572",
       "hq": null,
-      "yesterdayVs": "6883667",
-      "weeklyVs": "111726907"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Dragonètte",
-      "power": "194381900",
-      "thp": "122056586",
+      "power": "200208768",
+      "thp": "122057361",
       "kills": "3706784",
       "hq": null,
-      "yesterdayVs": "5130750",
-      "weeklyVs": "107931250"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Drakarys726",
-      "power": "128895946",
+      "power": "127947799",
       "thp": null,
       "kills": "1310425",
       "hq": null,
-      "yesterdayVs": "11220533",
-      "weeklyVs": "135048344"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "DubleDee",
-      "power": "121087035",
+      "power": "125774910",
       "thp": null,
       "kills": "691846",
       "hq": null,
-      "yesterdayVs": "7110995",
-      "weeklyVs": "88979400"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "El3vEnBaNg",
-      "power": "198442530",
-      "thp": "104848215",
+      "power": "199976470",
+      "thp": "105092707",
       "kills": "6407736",
       "hq": null,
-      "yesterdayVs": "5040450",
-      "weeklyVs": "79281338"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "ElfieBrooke",
-      "power": "170888304",
+      "power": "161869890",
       "thp": null,
       "kills": "3963734",
       "hq": null,
-      "yesterdayVs": "6094038",
-      "weeklyVs": "149992462"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Ember Dragon",
-      "power": "214048972",
-      "thp": "111738905",
+      "power": "217246727",
+      "thp": "111741322",
       "kills": "6560586",
       "hq": null,
-      "yesterdayVs": "4321950",
-      "weeklyVs": "107405444"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "FIREHEART10",
-      "power": "155617508",
+      "power": "159833725",
       "thp": null,
       "kills": "1471025",
       "hq": null,
-      "yesterdayVs": "5328150",
-      "weeklyVs": "81306842"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "GRNDDGR",
-      "power": "140247937",
+      "power": "143471405",
       "thp": "58600000",
       "kills": "394754",
       "hq": null,
-      "yesterdayVs": "3714243",
-      "weeklyVs": "87010047"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "General JesterJ",
-      "power": "163729381",
+      "power": "165145128",
       "thp": null,
       "kills": "139895",
       "hq": null,
-      "yesterdayVs": "5573799",
-      "weeklyVs": "47015244"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "General dynamite",
-      "power": "103033326",
+      "power": "100924942",
       "thp": null,
       "kills": "363447",
       "hq": null,
-      "yesterdayVs": "2700000",
-      "weeklyVs": "82179249"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Go No Go",
-      "power": "184420569",
+      "power": "186017578",
       "thp": null,
       "kills": "2372697",
       "hq": null,
-      "yesterdayVs": "6697500",
-      "weeklyVs": "79216973"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "GoHuskers",
-      "power": "122594208",
+      "power": "120591102",
       "thp": "64000000",
       "kills": "433211",
       "hq": null,
-      "yesterdayVs": "6152400",
-      "weeklyVs": "81187936"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "H20MAN",
-      "power": "171784358",
-      "thp": "103480110",
+      "power": "175531441",
+      "thp": "103816262",
       "kills": "4147885",
       "hq": null,
-      "yesterdayVs": "22792866",
-      "weeklyVs": "146267168"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Hogsyall",
-      "power": "120930576",
+      "power": "120697103",
       "thp": null,
       "kills": "947330",
       "hq": null,
-      "yesterdayVs": "7290750",
-      "weeklyVs": "38992021"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "HoneyCakes",
-      "power": "79025435",
+      "power": "81330765",
       "thp": "30200000",
       "kills": "611612",
       "hq": null,
-      "yesterdayVs": "3499616",
-      "weeklyVs": "45003475"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Hybriddom1",
-      "power": "127755239",
+      "power": "131353978",
       "thp": null,
       "kills": "841029",
       "hq": null,
-      "yesterdayVs": "3505716",
-      "weeklyVs": "45808863"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "IzyB3",
-      "power": "137027604",
+      "power": "135723781",
       "thp": null,
       "kills": "696596",
       "hq": null,
-      "yesterdayVs": "480000",
-      "weeklyVs": "48048907"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "JABALLS",
-      "power": "142576584",
+      "power": "145475925",
       "thp": null,
       "kills": "688116",
       "hq": null,
-      "yesterdayVs": "9324428",
-      "weeklyVs": "59076309"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "JacksD7",
-      "power": "142565609",
+      "power": "142863325",
       "thp": null,
       "kills": "492478",
       "hq": null,
-      "yesterdayVs": "8078700",
-      "weeklyVs": "70829648"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Jancar777",
-      "power": "158223607",
-      "thp": "99062500",
+      "power": "163215051",
+      "thp": "99387250",
       "kills": "4147753",
       "hq": null,
-      "yesterdayVs": "10323560",
-      "weeklyVs": "108135492"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "JohnnyW1ld",
-      "power": "236294863",
-      "thp": "128271336",
+      "power": "236053331",
+      "thp": "128635444",
       "kills": "2589337",
       "hq": null,
-      "yesterdayVs": "4534920",
-      "weeklyVs": "119008968"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "JonWucky",
-      "power": "160366621",
+      "power": "165204811",
       "thp": null,
       "kills": "265099",
       "hq": null,
-      "yesterdayVs": "4147500",
-      "weeklyVs": "74390565"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "JudgyJudy",
-      "power": "167900040",
-      "thp": "98772702",
+      "power": "169241216",
+      "thp": "99127234",
       "kills": "1358985",
       "hq": null,
-      "yesterdayVs": "4471756",
-      "weeklyVs": "92240239"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Just A Fkn Tank",
-      "power": "161563435",
+      "power": "163850429",
       "thp": null,
       "kills": "583217",
       "hq": null,
-      "yesterdayVs": "6175260",
-      "weeklyVs": "164259850"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "KConDuneReaper",
-      "power": "178667494",
-      "thp": "106919817",
+      "power": "181301009",
+      "thp": "106924573",
       "kills": "1145824",
       "hq": null,
-      "yesterdayVs": "3288300",
-      "weeklyVs": "94396375"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Katie1776",
-      "power": "102262313",
+      "power": "102823741",
       "thp": null,
       "kills": "115457",
       "hq": null,
-      "yesterdayVs": "3406050",
-      "weeklyVs": "58686758"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Keetja",
-      "power": "150526035",
+      "power": "154016733",
       "thp": "69000000",
       "kills": "424170",
       "hq": null,
-      "yesterdayVs": "7200600",
-      "weeklyVs": "86728540"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "KencityXX",
-      "power": "126118328",
+      "power": "150074017",
       "thp": null,
       "kills": "346478",
       "hq": null,
-      "yesterdayVs": "3939150",
-      "weeklyVs": "85242581"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "King Bubbah Jay",
-      "power": "132011206",
+      "power": "126943155",
       "thp": null,
-      "kills": "2439288",
+      "kills": "2455500",
       "hq": null,
-      "yesterdayVs": "5679116",
-      "weeklyVs": "68268506"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "LOKO1971",
-      "power": "163164231",
+      "power": "162381652",
       "thp": null,
       "kills": "599812",
       "hq": null,
-      "yesterdayVs": "2700000",
-      "weeklyVs": "35612548"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "LetBim",
-      "power": "135453147",
+      "power": "138840606",
       "thp": null,
       "kills": "4169800",
       "hq": null,
-      "yesterdayVs": "12518448",
-      "weeklyVs": "110526460"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Loudog90",
-      "power": "125299583",
+      "power": "125282364",
       "thp": null,
       "kills": "548201",
       "hq": null,
-      "yesterdayVs": "3211350",
-      "weeklyVs": "64792626"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "LuckyCharms23",
-      "power": "158411789",
+      "power": "160746648",
       "thp": null,
       "kills": "710999",
       "hq": null,
-      "yesterdayVs": "3517500",
-      "weeklyVs": "77138871"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Lô Lô 95",
-      "power": "101427764",
+      "power": "99842031",
       "thp": null,
       "kills": "1827344",
       "hq": null,
-      "yesterdayVs": "2929431",
-      "weeklyVs": "96183510"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "MJArmy",
-      "power": "167279665",
+      "power": "165743184",
       "thp": null,
       "kills": "265587",
       "hq": null,
-      "yesterdayVs": "2743500",
-      "weeklyVs": "64664096"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Ma7eruix",
-      "power": "129561885",
+      "power": "128479499",
       "thp": null,
       "kills": "2217353",
       "hq": null,
       "yesterdayVs": "0",
-      "weeklyVs": "48757539"
+      "weeklyVs": "0"
     },
     {
       "name": "McDirick",
-      "power": "183647697",
-      "thp": "125740200",
+      "power": "184535022",
+      "thp": "125851626",
       "kills": "8016002",
       "hq": null,
-      "yesterdayVs": "24497801",
-      "weeklyVs": "135722849"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Mil14",
-      "power": "200979219",
-      "thp": "120585409",
+      "power": "206031760",
+      "thp": "120776377",
       "kills": "14842834",
       "hq": null,
-      "yesterdayVs": "5180665",
-      "weeklyVs": "99639260"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Mmarronn",
-      "power": "109416427",
+      "power": "115118338",
       "thp": null,
       "kills": "269095",
       "hq": null,
-      "yesterdayVs": "6445114",
-      "weeklyVs": "67260082"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Myosin",
-      "power": "179805642",
-      "thp": "100434387",
-      "kills": "3085554",
+      "power": "182270971",
+      "thp": "100445765",
+      "kills": "3112051",
       "hq": null,
-      "yesterdayVs": "7262251",
-      "weeklyVs": "78142585"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Omn Setty",
-      "power": "143795370",
+      "power": "146963854",
       "thp": null,
       "kills": "5918130",
       "hq": null,
-      "yesterdayVs": "6297195",
-      "weeklyVs": "87393678"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "PlotTwisT",
-      "power": "145543816",
+      "power": "153233385",
       "thp": "78100000",
       "kills": "4147548",
       "hq": null,
-      "yesterdayVs": "7324050",
-      "weeklyVs": "80299187"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Pourdecisions",
-      "power": "171368836",
+      "power": "170382552",
       "thp": null,
       "kills": "168916",
       "hq": null,
-      "yesterdayVs": "2664970",
-      "weeklyVs": "49637464"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Pøison Ivy",
-      "power": "158783123",
+      "power": "158364668",
       "thp": null,
       "kills": "2202449",
       "hq": null,
-      "yesterdayVs": "3335700",
-      "weeklyVs": "47740184"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Rex LS7",
-      "power": "184336957",
-      "thp": "116203003",
+      "power": "191126599",
+      "thp": "116376937",
       "kills": "4102332",
       "hq": null,
-      "yesterdayVs": "9275600",
-      "weeklyVs": "144275337"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "RockOfTheMarne",
-      "power": "105400895",
+      "power": "106418500",
       "thp": null,
       "kills": "362938",
       "hq": null,
-      "yesterdayVs": "4654797",
-      "weeklyVs": "69899900"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "SSStealth",
-      "power": "112265188",
+      "power": "116567560",
       "thp": null,
       "kills": "451652",
       "hq": null,
-      "yesterdayVs": "3279300",
-      "weeklyVs": "53813672"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Sammy828",
-      "power": "152942943",
+      "power": "154495026",
       "thp": null,
       "kills": "1206148",
       "hq": null,
-      "yesterdayVs": "3339150",
-      "weeklyVs": "121446344"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "SandFOX",
-      "power": "162145281",
+      "power": "165739957",
       "thp": null,
       "kills": "707277",
       "hq": null,
-      "yesterdayVs": "7296358",
-      "weeklyVs": "77806618"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Sasukitty",
-      "power": "134408731",
+      "power": "133145337",
       "thp": null,
       "kills": "200440",
       "hq": null,
-      "yesterdayVs": "2615100",
-      "weeklyVs": "81646728"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Skiff1980",
-      "power": "164041406",
-      "thp": "100797329",
+      "power": "163724883",
+      "thp": "100817236",
       "kills": "2955316",
       "hq": null,
-      "yesterdayVs": "5388750",
-      "weeklyVs": "167890841"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Sniperbird",
-      "power": "120727684",
+      "power": "127632326",
       "thp": "68600000",
       "kills": "798047",
       "hq": null,
-      "yesterdayVs": "4470830",
-      "weeklyVs": "49074385"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "SpareParts709",
-      "power": "171435388",
+      "power": "173267910",
       "thp": null,
       "kills": "209058",
       "hq": null,
-      "yesterdayVs": "5966400",
-      "weeklyVs": "72344098"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "SpyderBite",
-      "power": "159859026",
-      "thp": "104300834",
+      "power": "167185285",
+      "thp": "104654095",
       "kills": "2523890",
       "hq": null,
-      "yesterdayVs": "13773304",
-      "weeklyVs": "153772554"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Stinkyfield",
-      "power": "166746690",
+      "power": "165423753",
       "thp": null,
       "kills": "1140717",
       "hq": null,
-      "yesterdayVs": "2807550",
-      "weeklyVs": "53212529"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Stoked3",
-      "power": "133939511",
+      "power": "136113110",
       "thp": null,
       "kills": "708721",
       "hq": null,
-      "yesterdayVs": "2988960",
-      "weeklyVs": "23740532"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Super JuNiOr",
-      "power": "152273998",
+      "power": "151112385",
       "thp": "77600000",
       "kills": "5393771",
       "hq": null,
-      "yesterdayVs": "22748210",
-      "weeklyVs": "104436743"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "The GraveDigger",
-      "power": "184345555",
-      "thp": "99381997",
+      "power": "182861788",
+      "thp": "99637865",
       "kills": "3387416",
       "hq": null,
-      "yesterdayVs": "2802600",
-      "weeklyVs": "53021115"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "The War OWL",
-      "power": "136523117",
+      "power": "135912871",
       "thp": null,
       "kills": "3523042",
       "hq": null,
-      "yesterdayVs": "5527020",
-      "weeklyVs": "61714666"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "The real DSA",
-      "power": "225042291",
+      "power": "226300895",
       "thp": "121271334",
       "kills": "3480754",
       "hq": null,
-      "yesterdayVs": "8133563",
-      "weeklyVs": "72796807"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "TomRhodes",
-      "power": "165992972",
+      "power": "167617255",
       "thp": null,
       "kills": "302560",
       "hq": null,
-      "yesterdayVs": "3300000",
-      "weeklyVs": "39177704"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Topzeira da guerra",
-      "power": "150556080",
+      "power": "149457758",
       "thp": null,
       "kills": "895158",
       "hq": null,
-      "yesterdayVs": "3511634",
-      "weeklyVs": "75897692"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "TruPtGard",
-      "power": "181311517",
-      "thp": "114197138",
+      "power": "181780414",
+      "thp": "114464903",
       "kills": "2218374",
       "hq": null,
-      "yesterdayVs": "13379952",
-      "weeklyVs": "88885735"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "VVVVvvvv",
-      "power": "141832843",
+      "power": "140451101",
       "thp": null,
       "kills": "256318",
       "hq": null,
-      "yesterdayVs": "3831750",
-      "weeklyVs": "60525589"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Vordon888",
-      "power": "122839283",
+      "power": "121799349",
       "thp": null,
       "kills": "619648",
       "hq": null,
-      "yesterdayVs": "6595050",
-      "weeklyVs": "42840396"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Weeks304",
-      "power": "131744546",
+      "power": "134844005",
       "thp": null,
       "kills": "870318",
       "hq": null,
-      "yesterdayVs": "3680250",
-      "weeklyVs": "88698991"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "WpgLos",
-      "power": "137847711",
+      "power": "138538451",
       "thp": null,
       "kills": "118260",
       "hq": null,
-      "yesterdayVs": "3222900",
-      "weeklyVs": "53662460"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "Wrecktangle27",
-      "power": "158729975",
+      "power": "157206549",
       "thp": null,
       "kills": "684943",
       "hq": null,
-      "yesterdayVs": "4187250",
-      "weeklyVs": "89526053"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "commanderbigdawg",
-      "power": "163251085",
+      "power": "163311068",
       "thp": null,
       "kills": "118925",
       "hq": null,
-      "yesterdayVs": "3682200",
-      "weeklyVs": "97269825"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "db666",
-      "power": "146287599",
+      "power": "145536567",
       "thp": null,
       "kills": "21068",
       "hq": null,
       "yesterdayVs": "0",
-      "weeklyVs": "49575531"
+      "weeklyVs": "0"
     },
     {
       "name": "ghostdog203",
-      "power": "127199375",
+      "power": "132353229",
       "thp": "60900000",
       "kills": "78854",
       "hq": null,
-      "yesterdayVs": "3387450",
-      "weeklyVs": "71675392"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "milllaaaaa",
-      "power": "122705846",
+      "power": "127014099",
       "thp": null,
       "kills": "2826983",
       "hq": null,
-      "yesterdayVs": "3525000",
-      "weeklyVs": "90266612"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "ssDewm",
-      "power": "150800303",
-      "thp": "106822935",
+      "power": "153460923",
+      "thp": "106823823",
       "kills": "2027723",
       "hq": null,
-      "yesterdayVs": "3038326",
-      "weeklyVs": "56795710"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "xx Major Oliver xx",
-      "power": "129803204",
+      "power": "149757115",
       "thp": null,
       "kills": "117717",
       "hq": null,
-      "yesterdayVs": "4897350",
-      "weeklyVs": "59744441"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     },
     {
       "name": "여름이 최고야",
-      "power": "168531675",
+      "power": "167409256",
       "thp": null,
       "kills": "3651149",
       "hq": null,
-      "yesterdayVs": "3914100",
-      "weeklyVs": "49420863"
+      "yesterdayVs": "0",
+      "weeklyVs": "0"
     }
   ]
 }
