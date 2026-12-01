@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T07:08:29.190Z",
+  "generated_at": "2026-12-01T15:05:13.001Z",
   "alliance": "Havoc",
   "members": [
     {
@@ -32,6 +32,9 @@
     },
     {
       "name": "Big Meat BBQ"
+    },
+    {
+      "name": "Biohaz Queen"
     },
     {
       "name": "BlackWidows"
@@ -100,9 +103,6 @@
       "name": "General dynamite"
     },
     {
-      "name": "Go No Go"
-    },
-    {
       "name": "GoHuskers"
     },
     {
@@ -137,9 +137,6 @@
     },
     {
       "name": "JudgyJudy"
-    },
-    {
-      "name": "Just A Fkn Tank"
     },
     {
       "name": "KConDuneReaper"
