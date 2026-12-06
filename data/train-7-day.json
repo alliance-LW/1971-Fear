@@ -3,154 +3,154 @@
   "status": "LOCKED",
   "source": "FarmOps API via GitHub Actions",
   "selection_method": "Eligibility rules first, then deterministic 70% VS / 30% Tech Donations ranking; no random component.",
-  "source_week": "2026-11-23 to 2026-11-29",
-  "schedule_week": "2026-11-29 to 2026-12-05",
-  "generated_at": "2026-11-29T10:13:14.973Z",
+  "source_week": "2026-11-30 to 2026-12-06",
+  "schedule_week": "2026-12-06 to 2026-12-12",
+  "generated_at": "2026-12-06T10:14:38.359Z",
   "days": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "conductor": {
-        "primary": "SpyderBite",
-        "score": 84.01,
+        "primary": "Rex LS7",
+        "score": 89.69,
         "alternates": [
-          "ElfieBrooke",
-          "McDirick",
-          "BeFE"
+          "JohnnyW1ld",
+          "H20MAN",
+          "Keetja"
         ]
       },
       "vip": {
-        "primary": "Just A Fkn Tank",
-        "score": 80.08,
+        "primary": "TruPtGard",
+        "score": 84.12,
         "alternates": [
-          "Dalai Bagger",
-          "6 0 2 K",
-          "AchMeddeadterrorist"
+          "JudgyJudy",
+          "Archimedes X",
+          "Big Meat BBQ"
         ]
       }
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "conductor": {
-        "primary": "ElfieBrooke",
-        "score": 78.66,
+        "primary": "JohnnyW1ld",
+        "score": 83.91,
         "alternates": [
-          "BeFE",
-          "Dalai Bagger",
-          "6 0 2 K"
+          "Keetja",
+          "JudgyJudy",
+          "Archimedes X"
         ]
       },
       "vip": {
-        "primary": "McDirick",
-        "score": 68.2,
+        "primary": "H20MAN",
+        "score": 83.54,
         "alternates": [
-          "AchMeddeadterrorist",
-          "Sammy828",
-          "BriVado"
+          "Big Meat BBQ",
+          "Weeks304",
+          "SandFOX"
         ]
       }
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "conductor": {
-        "primary": "BeFE",
-        "score": 66.97,
+        "primary": "Keetja",
+        "score": 83.15,
         "alternates": [
-          "6 0 2 K",
-          "AchMeddeadterrorist",
-          "Sammy828"
+          "Archimedes X",
+          "Big Meat BBQ",
+          "Weeks304"
         ]
       },
       "vip": {
-        "primary": "Dalai Bagger",
-        "score": 66.94,
+        "primary": "JudgyJudy",
+        "score": 81.95,
         "alternates": [
-          "BriVado",
-          "Jancar777",
-          "DrWho10"
+          "SandFOX",
+          "KConDuneReaper",
+          "GoHuskers"
         ]
       }
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "conductor": {
-        "primary": "6 0 2 K",
-        "score": 65.94,
+        "primary": "Archimedes X",
+        "score": 80.81,
         "alternates": [
-          "Sammy828",
-          "BriVado",
-          "Jancar777"
+          "Weeks304",
+          "SandFOX",
+          "KConDuneReaper"
         ]
       },
       "vip": {
-        "primary": "AchMeddeadterrorist",
-        "score": 63.29,
+        "primary": "Big Meat BBQ",
+        "score": 76.56,
         "alternates": [
-          "DrWho10",
-          "AshℲɒllǝn Angel",
-          "Dolly Dragonfruit"
+          "GoHuskers",
+          "Katie1776",
+          "JABALLS"
         ]
       }
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "conductor": {
-        "primary": "Sammy828",
-        "score": 62.69,
+        "primary": "Weeks304",
+        "score": 75.12,
         "alternates": [
-          "Jancar777",
-          "DrWho10",
-          "AshℲɒllǝn Angel"
+          "KConDuneReaper",
+          "GoHuskers",
+          "Katie1776"
         ]
       },
       "vip": {
-        "primary": "BriVado",
-        "score": 61.83,
+        "primary": "SandFOX",
+        "score": 73.18,
         "alternates": [
-          "Dolly Dragonfruit",
+          "JABALLS",
           "Crashley86",
-          "KencityXX"
+          "Omn Setty"
         ]
       }
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "conductor": {
-        "primary": "Jancar777",
-        "score": 61.17,
+        "primary": "KConDuneReaper",
+        "score": 71.6,
         "alternates": [
-          "AshℲɒllǝn Angel",
-          "Dolly Dragonfruit",
+          "Katie1776",
+          "JABALLS",
           "Crashley86"
         ]
       },
       "vip": {
-        "primary": "DrWho10",
-        "score": 59.62,
+        "primary": "GoHuskers",
+        "score": 70.87,
         "alternates": [
-          "KencityXX",
-          "Dragonètte",
-          "KConDuneReaper"
+          "Omn Setty",
+          "BoostedT70",
+          "LuckyCharms23"
         ]
       }
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-12",
       "conductor": {
-        "primary": "AshℲɒllǝn Angel",
-        "score": 59.23,
+        "primary": "Katie1776",
+        "score": 70.51,
         "alternates": [
           "Crashley86",
-          "KencityXX",
-          "Dragonètte"
+          "Omn Setty",
+          "BoostedT70"
         ]
       },
       "vip": {
-        "primary": "Dolly Dragonfruit",
-        "score": 58.83,
+        "primary": "JABALLS",
+        "score": 67.76,
         "alternates": [
-          "KConDuneReaper",
-          "Aro102",
-          "Weeks304"
+          "LuckyCharms23",
+          "Super JuNiOr",
+          "Dragonètte"
         ]
       }
     }
