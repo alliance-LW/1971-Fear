@@ -7,7 +7,17 @@ const statePath='data/train-notice-state.json';
 const state=fs.existsSync(statePath)?JSON.parse(fs.readFileSync(statePath)): {};
 async function send(content){const url=process.env.TRAIN_DISCORD_WEBHOOK_URL;if(!url)throw Error('Missing webhook secret');const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[]}})});if(!res.ok)throw Error('Discord HTTP '+res.status);}
 async function main(){
-if(test){await send('🚂 FEAR Train Scheduler — TEST ONLY. Discord connection successful. No player action required. https://1971fear.com/train-7-day.html');return;}
+if(test){
+for(const train of [1,2]){
+const date=new Date(now);if(train===1)date.setUTCDate(date.getUTCDate()+1);
+const day=date.toISOString().slice(0,10);
+const row=roster.days.find(x=>x.date===day)||roster.days[0];
+const a=train===1?row:row?.train2;
+if(!a?.conductor?.primary||!a?.vip?.primary)throw Error('Missing test assignment for train '+train);
+const slot=x=>x.primary+(x.rank?' — Rank #'+x.rank:'');
+await send('🚂 **TEST ONLY — TRAIN '+train+' — 30 MINUTE REMINDER**\nSample roster date: '+row.date+' | Departure: '+(train===1?'00:00':'15:00')+' server time\nConductor: '+slot(a.conductor)+'\nVIP: '+slot(a.vip)+'\nTEST ONLY — No player action required.\nhttps://1971fear.com/train-7-day.html');
+}return;}
+
 for(const [train,departure] of [[1,0],[2,900]])for(const lead of [60,30,5,0]){
 const target=(departure-lead+1440)%1440;
 const elapsed=(minute-target+1440)%1440;
