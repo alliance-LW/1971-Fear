@@ -1,0 +1,30 @@
+name: HVOC Registration Commands
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Register Discord commands
+        env:
+          BOT_TOKEN: ${{ secrets.HVOC_REGISTRATION_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request
+          token = os.environ.get("BOT_TOKEN", "").strip()
+          if not token:
+              raise SystemExit("Missing HVOC_REGISTRATION_BOT_TOKEN")
+          commands = [
+              {"name":"register","description":"Register your Last War commander name","type":1,"options":[{"name":"commander","description":"Search for your commander name","type":3,"required":True,"autocomplete":True}]},
+              {"name":"profile","description":"View your HVOC registration","type":1},
+              {"name":"roster","description":"View HVOC registration progress","type":1}
+          ]
+          req = urllib.request.Request("https://discord.com/api/v10/applications/1579948362705141863/commands", data=json.dumps(commands).encode(), headers={"Authorization":"Bot "+token,"Content-Type":"application/json","User-Agent":"HVOC Registration (https://1971fear.com, 1.0)"}, method="PUT")
+          with urllib.request.urlopen(req, timeout=30) as response:
+              result = json.load(response)
+          for command in result:
+              print("Registered /" + command["name"])
+          assert {c["name"] for c in result} == {c["name"] for c in commands}
+          PY
