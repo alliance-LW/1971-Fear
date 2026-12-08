@@ -1,0 +1,39 @@
+name: FEAR Train Discord Notifications
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Send a test notification only
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: fear-train-notifications
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/train-discord.js
+        env:
+          TRAIN_DISCORD_WEBHOOK_URL: ${{ secrets.TRAIN_DISCORD_WEBHOOK_URL }}
+          TRAIN_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f data/train-notice-state.json ]; then
+            git add data/train-notice-state.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Record train notifications"
+              git pull --rebase
+              git push
+            fi
+          fi
