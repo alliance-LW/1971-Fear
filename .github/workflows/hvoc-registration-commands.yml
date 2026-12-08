@@ -18,6 +18,7 @@ jobs:
               raise SystemExit("Missing HVOC_REGISTRATION_BOT_TOKEN")
           commands = [
               {"name":"register","description":"Register your Last War commander name","type":1,"options":[{"name":"commander","description":"Search for your commander name","type":3,"required":True,"autocomplete":True}]},
+              {"name":"register-manual","description":"Register by typing your exact commander name","type":1,"options":[{"name":"commander","description":"Type your exact Last War commander name","type":3,"required":True}]},
               {"name":"profile","description":"View your HVOC registration","type":1},
               {"name":"roster","description":"View HVOC registration progress","type":1}
           ]
