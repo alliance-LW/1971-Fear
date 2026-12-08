@@ -509,13 +509,6 @@ async function generate() {
       );
     }
 
-    if (
-      previousAssignments.has(normalizeName(member.name))
-    ) {
-      reasons.push(
-        "Conductor/VIP assigned previous week"
-      );
-    }
 
     if (unavailable.has(member.name)) {
       reasons.push("Marked unavailable");
@@ -550,9 +543,9 @@ async function generate() {
     `Eligible members: ${eligible.length}`
   );
 
-  if (eligible.length < 8) {
+  if (eligible.length < 28) {
     throw new Error(
-      `Need at least 8 eligible members. ` +
+      `Need at least 28 eligible members. ` +
       `Only ${eligible.length} were found.`
     );
   }
@@ -676,14 +669,14 @@ async function generate() {
         "Member must have at least 30,000 weekly Tech Donations.",
         "Member must have imported VS points for the scoring week.",
         "Member must not be marked unavailable.",
-        "Anyone actually assigned Conductor or VIP in the previous week is excluded.",
+        "Previous-week assignments are excluded from Sunday random selection.",
         "Eligible members are ranked by 70% normalized VS performance plus 30% normalized Tech Donations.",
-        "The 14 highest-ranked unique eligible members fill the 7 daily Conductor/VIP primary positions.",
+        "Top 24 fill Monday–Saturday positions across two trains; four random eligible members fill Sunday.",
         "A member can hold only one primary Train position in the generated week.",
         "Alternates are the next highest-ranked eligible members not already used as a primary at that point."
       ],
       cooldown:
-        "Anyone actually assigned Conductor or VIP in the previous week is excluded."
+        "Previous-week assignments are excluded from Sunday random selection."
     },
 
     data_summary: {
@@ -705,52 +698,26 @@ async function generate() {
   // Generated once by GitHub Actions after Saturday reset.
   // The website only displays this committed result.
   // --------------------------------------------------
-  const schedulePool = audit
-    .filter(item => item.status === "ELIGIBLE")
-    .map(item => ({ ...item }))
-    .sort((a, b) => (b.final || 0) - (a.final || 0));
-
-  if (schedulePool.length < 14) {
-    throw new Error("Need at least 14 eligible members to create the 7-day schedule.");
-  }
-
-  const scheduleUsed = new Set();
-  const takeScheduleMember = () => {
-    const member = schedulePool.find(item => !scheduleUsed.has(item.name));
-    if (!member) throw new Error("Not enough unique members for 7-day schedule.");
-    scheduleUsed.add(member.name);
-    return member;
-  };
-
-  // FEAR Train week runs Sunday through Saturday. FarmOps weekEnd is Sunday, so Day 1 starts on weekEnd.
+  const schedulePool = audit.filter(x => x.status === "ELIGIBLE").sort((a,b) => b.final-a.final);
+  const ranked = schedulePool.slice(0,24);
+  const randomPool = schedulePool.slice(24).filter(x => !previousAssignments.has(normalizeName(x.name)));
+  if (randomPool.length < 4) throw new Error("Need four eligible Sunday members outside top 24 and previous week.");
+  const random = Array.from({length:4},()=>randomPool.splice(crypto.randomInt(randomPool.length),1)[0]);
+  const used = new Set([...ranked,...random].map(x=>x.name));
+  const alternates = schedulePool.filter(x=>!used.has(x.name)&&!previousAssignments.has(normalizeName(x.name))).map(x=>x.name);
+  const slot = x => ({primary:x.name,score:x.final,alternates:alternates.slice(0,3)});
   const scheduleStart = weekEnd;
-  const days = [];
-
-  for (let i = 0; i < 7; i++) {
-    const conductor = takeScheduleMember();
-    const vip = takeScheduleMember();
-    const remaining = schedulePool.filter(item => !scheduleUsed.has(item.name));
-
-    days.push({
-      date: addDays(scheduleStart, i),
-      conductor: {
-        primary: conductor.name,
-        score: conductor.final,
-        alternates: remaining.slice(0, 3).map(item => item.name)
-      },
-      vip: {
-        primary: vip.name,
-        score: vip.final,
-        alternates: remaining.slice(3, 6).map(item => item.name)
-      }
-    });
-  }
-
+  const days = Array.from({length:7},(_,i)=>({
+    date:addDays(scheduleStart,i),
+    conductor:slot(i?ranked[i-1]:random[0]),
+    vip:slot(i?ranked[i+11]:random[1]),
+    train2:{conductor:slot(i?ranked[i+5]:random[2]),vip:slot(i?ranked[i+17]:random[3])}
+  }));
   const weeklySchedule = {
     schema_version: 1,
     status: "LOCKED",
     source: "FarmOps API via GitHub Actions",
-    selection_method: "Eligibility rules first, then deterministic 70% VS / 30% Tech Donations ranking; no random component.",
+    selection_method: "70% VS / 30% Tech Donations; ranked Monday–Saturday; Sunday random outside top 24 and previous week.",
     source_week: `${weekStart} to ${weekEnd}`,
     schedule_week: `${scheduleStart} to ${addDays(scheduleStart, 6)}`,
     generated_at: new Date().toISOString(),
@@ -767,8 +734,8 @@ async function generate() {
   history.weeks.push({
     schedule_week: weeklySchedule.schedule_week,
     assigned: {
-      conductor: days.map(day => day.conductor.primary),
-      vip: days.map(day => day.vip.primary)
+      conductor: days.flatMap(day => [day.conductor.primary,day.train2.conductor.primary]),
+      vip: days.flatMap(day => [day.vip.primary,day.train2.vip.primary])
     }
   });
   history.weeks.sort((a, b) => a.schedule_week.localeCompare(b.schedule_week));
