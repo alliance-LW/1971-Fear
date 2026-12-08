@@ -21,6 +21,10 @@ jobs:
               {"name":"profile","description":"View your HVOC registration","type":1},
               {"name":"roster","description":"View HVOC registration progress","type":1}
           ]
+          for name, description in [("pending","View pending registrations"),("registered","View approved registrations"),("unregistered","View unregistered commanders")]:
+              commands.append({"name":name,"description":description,"type":1,"options":[{"name":"page","description":"Page number","type":4,"required":False,"min_value":1}]})
+          for name, description in [("approve","Approve a pending registration"),("reject","Reject a pending registration"),("unregister","Remove an approved registration")]:
+              commands.append({"name":name,"description":description,"type":1,"options":[{"name":"commander","description":"Exact commander name","type":3,"required":True}]})
           req = urllib.request.Request("https://discord.com/api/v10/applications/1579948362705141863/commands", data=json.dumps(commands).encode(), headers={"Authorization":"Bot "+token,"Content-Type":"application/json","User-Agent":"HVOC Registration (https://1971fear.com, 1.0)"}, method="PUT")
           with urllib.request.urlopen(req, timeout=30) as response:
               result = json.load(response)
