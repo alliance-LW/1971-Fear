@@ -1,107 +1,42 @@
 {
   "schema_version": 1,
   "status": "LOCKED",
-  "source": "Saved FarmOps weekly audit",
-  "selection_method": "70% VS / 30% Tech Donations; ranked Monday–Saturday; Sunday random outside top 24 and previous week.",
+  "source": "Manual roster supplied by alliance leadership",
+  "selection_method": "Manual assignments; ranks from saved weekly 70/30 results.",
   "source_week": "2026-11-30 to 2026-12-06",
-  "schedule_week": "2026-12-06 to 2026-12-12",
-  "generated_at": "2026-12-08T00:07:58.343Z",
+  "schedule_week": "2026-12-07 to 2026-12-13",
+  "generated_at": "2026-12-08T01:10:27.414Z",
   "days": [
-    {
-      "date": "2026-12-06",
-      "conductor": {
-        "primary": "HoneyCakes",
-        "rank": 79,
-        "score": 29.47,
-        "selection": "random",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
-      },
-      "vip": {
-        "primary": "Sasukitty",
-        "rank": 72,
-        "score": 34.36,
-        "selection": "random",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
-      },
-      "train2": {
-        "conductor": {
-          "primary": "JacksD7",
-          "rank": 75,
-          "score": 33.33,
-          "selection": "random",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
-        },
-        "vip": {
-          "primary": "Loudog90",
-          "rank": 35,
-          "score": 48.94,
-          "selection": "random",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-07",
       "conductor": {
-        "primary": "BriVado",
-        "rank": 1,
-        "score": 97.02,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "Omn Setty",
+        "rank": 25,
+        "score": 53.36,
+        "selection": "manual",
+        "alternates": []
       },
       "vip": {
-        "primary": "AshℲɒllǝn Angel",
-        "rank": 13,
-        "score": 63.93,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "Dolly Dragonfruit",
+        "rank": 42,
+        "score": 46.08,
+        "selection": "manual",
+        "alternates": []
       },
       "train2": {
         "conductor": {
-          "primary": "TruPtGard",
-          "rank": 7,
-          "score": 67.98,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "JABALLS",
+          "rank": 20,
+          "score": 58.71,
+          "selection": "manual",
+          "alternates": []
         },
         "vip": {
-          "primary": "KConDuneReaper",
-          "rank": 19,
-          "score": 59.83,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "Stoked3",
+          "rank": 46,
+          "score": 45.28,
+          "selection": "manual",
+          "alternates": []
         }
       }
     },
@@ -111,242 +46,195 @@
         "primary": "DrWho10",
         "rank": 2,
         "score": 86.94,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "selection": "manual",
+        "alternates": []
       },
       "vip": {
-        "primary": "BeFE",
-        "rank": 14,
-        "score": 62.33,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "Sammy828",
+        "rank": 16,
+        "score": 61.1,
+        "selection": "manual",
+        "alternates": []
       },
       "train2": {
         "conductor": {
-          "primary": "H20MAN",
-          "rank": 8,
-          "score": 66.76,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "BriVado",
+          "rank": 1,
+          "score": 97.02,
+          "selection": "manual",
+          "alternates": []
         },
         "vip": {
-          "primary": "JABALLS",
-          "rank": 20,
-          "score": 58.71,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "AshℲɒllǝn Angel",
+          "rank": 13,
+          "score": 63.93,
+          "selection": "manual",
+          "alternates": []
         }
       }
     },
     {
       "date": "2026-12-09",
       "conductor": {
-        "primary": "Rex LS7",
-        "rank": 3,
-        "score": 73.38,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "McDirick",
+        "rank": 4,
+        "score": 72.94,
+        "selection": "manual",
+        "alternates": []
       },
       "vip": {
-        "primary": "Big Meat BBQ",
-        "rank": 15,
-        "score": 61.56,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "Katie1776",
+        "rank": 22,
+        "score": 56.36,
+        "selection": "manual",
+        "alternates": []
       },
       "train2": {
         "conductor": {
-          "primary": "Keetja",
-          "rank": 9,
-          "score": 66.73,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "Dalai Bagger",
+          "rank": 5,
+          "score": 70.48,
+          "selection": "manual",
+          "alternates": []
         },
         "vip": {
           "primary": "GoHuskers",
           "rank": 21,
           "score": 57.1,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "selection": "manual",
+          "alternates": []
         }
       }
     },
     {
       "date": "2026-12-10",
       "conductor": {
-        "primary": "McDirick",
-        "rank": 4,
-        "score": 72.94,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "H20MAN",
+        "rank": 8,
+        "score": 66.76,
+        "selection": "manual",
+        "alternates": []
       },
       "vip": {
-        "primary": "Sammy828",
-        "rank": 16,
-        "score": 61.1,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
-      },
-      "train2": {
-        "conductor": {
-          "primary": "SpyderBite",
-          "rank": 10,
-          "score": 66.13,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
-        },
-        "vip": {
-          "primary": "Katie1776",
-          "rank": 22,
-          "score": 56.36,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "conductor": {
-        "primary": "Dalai Bagger",
-        "rank": 5,
-        "score": 70.48,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
-      },
-      "vip": {
-        "primary": "SandFOX",
-        "rank": 17,
-        "score": 60.68,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "6 0 2 K",
+        "rank": 24,
+        "score": 54.83,
+        "selection": "manual",
+        "alternates": []
       },
       "train2": {
         "conductor": {
           "primary": "JudgyJudy",
           "rank": 11,
           "score": 65.5,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "selection": "manual",
+          "alternates": []
         },
         "vip": {
-          "primary": "Crashley86",
-          "rank": 23,
-          "score": 55.39,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "JohnnyW1ld",
+          "rank": 6,
+          "score": 68.69,
+          "selection": "manual",
+          "alternates": []
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "conductor": {
+        "primary": "Keetja",
+        "rank": 9,
+        "score": 66.73,
+        "selection": "manual",
+        "alternates": []
+      },
+      "vip": {
+        "primary": "SpyderBite",
+        "rank": 10,
+        "score": 66.13,
+        "selection": "manual",
+        "alternates": []
+      },
+      "train2": {
+        "conductor": {
+          "primary": "Rex LS7",
+          "rank": 3,
+          "score": 73.38,
+          "selection": "manual",
+          "alternates": []
+        },
+        "vip": {
+          "primary": "BeFE",
+          "rank": 14,
+          "score": 62.33,
+          "selection": "manual",
+          "alternates": []
         }
       }
     },
     {
       "date": "2026-12-12",
       "conductor": {
-        "primary": "JohnnyW1ld",
-        "rank": 6,
-        "score": 68.69,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "Archimedes X",
+        "rank": 12,
+        "score": 64.62,
+        "selection": "manual",
+        "alternates": []
       },
       "vip": {
-        "primary": "Weeks304",
-        "rank": 18,
-        "score": 60.6,
-        "selection": "ranked",
-        "alternates": [
-          "Omn Setty",
-          "LuckyCharms23",
-          "ssDewm"
-        ]
+        "primary": "SandFOX",
+        "rank": 17,
+        "score": 60.68,
+        "selection": "manual",
+        "alternates": []
       },
       "train2": {
         "conductor": {
-          "primary": "Archimedes X",
-          "rank": 12,
-          "score": 64.62,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "TruPtGard",
+          "rank": 7,
+          "score": 67.98,
+          "selection": "manual",
+          "alternates": []
         },
         "vip": {
-          "primary": "6 0 2 K",
-          "rank": 24,
-          "score": 54.83,
-          "selection": "ranked",
-          "alternates": [
-            "Omn Setty",
-            "LuckyCharms23",
-            "ssDewm"
-          ]
+          "primary": "Dragonètte",
+          "rank": 32,
+          "score": 51.47,
+          "selection": "manual",
+          "alternates": []
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "conductor": {
+        "primary": "Big Meat BBQ",
+        "rank": 15,
+        "score": 61.56,
+        "selection": "manual",
+        "alternates": []
+      },
+      "vip": {
+        "primary": "Super JuNiOr",
+        "rank": 31,
+        "score": 51.77,
+        "selection": "manual",
+        "alternates": []
+      },
+      "train2": {
+        "conductor": {
+          "primary": "Weeks304",
+          "rank": 18,
+          "score": 60.6,
+          "selection": "manual",
+          "alternates": []
+        },
+        "vip": {
+          "primary": "KConDuneReaper",
+          "rank": 19,
+          "score": 59.83,
+          "selection": "manual",
+          "alternates": []
         }
       }
     }
