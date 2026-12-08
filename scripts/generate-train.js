@@ -705,7 +705,7 @@ async function generate() {
   const random = Array.from({length:4},()=>randomPool.splice(crypto.randomInt(randomPool.length),1)[0]);
   const used = new Set([...ranked,...random].map(x=>x.name));
   const alternates = schedulePool.filter(x=>!used.has(x.name)&&!previousAssignments.has(normalizeName(x.name))).map(x=>x.name);
-  const slot = x => ({primary:x.name,score:x.final,alternates:alternates.slice(0,3)});
+  const slot = x => ({primary:x.name,rank:schedulePool.indexOf(x)+1,score:x.final,selection:random.includes(x)?"random":"ranked",alternates:alternates.slice(0,3)});
   const scheduleStart = weekEnd;
   const days = Array.from({length:7},(_,i)=>({
     date:addDays(scheduleStart,i),
