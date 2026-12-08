@@ -1,0 +1,19 @@
+name: HVOC Registration Announcement
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hvoc-registration-announcement
+  cancel-in-progress: false
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/hvoc-registration-announcement.js
+        env:
+          HVOC_REGISTRATION_BOT_TOKEN: ${{ secrets.HVOC_REGISTRATION_BOT_TOKEN }}
