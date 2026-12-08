@@ -21,7 +21,7 @@ jobs:
               {"name":"profile","description":"View your HVOC registration","type":1},
               {"name":"roster","description":"View HVOC registration progress","type":1}
           ]
-          for name, description in [("pending","View pending registrations"),("registered","View approved registrations"),("unregistered","View unregistered commanders")]:
+          for name, description in [("recover","Resend missing approval notifications"),("pending","View pending registrations"),("registered","View approved registrations"),("unregistered","View unregistered commanders")]:
               commands.append({"name":name,"description":description,"type":1,"options":[{"name":"page","description":"Page number","type":4,"required":False,"min_value":1}]})
           for name, description in [("approve","Approve a pending registration"),("reject","Reject a pending registration"),("unregister","Remove an approved registration")]:
               commands.append({"name":name,"description":description,"type":1,"options":[{"name":"commander","description":"Exact commander name","type":3,"required":True}]})
