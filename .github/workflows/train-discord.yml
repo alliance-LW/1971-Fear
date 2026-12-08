@@ -24,6 +24,7 @@ jobs:
       - run: node scripts/train-discord.js
         env:
           TRAIN_DISCORD_WEBHOOK_URL: ${{ secrets.TRAIN_DISCORD_WEBHOOK_URL }}
+          TRAIN_DISCORD_USER_MAP: ${{ secrets.TRAIN_DISCORD_USER_MAP }}
           TRAIN_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
       - if: always()
         run: |
