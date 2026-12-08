@@ -26,6 +26,14 @@ const lookup=name=>{const key=Object.keys(mapping).find(k=>k.trim().toLowerCase(
 async function send(content,users=[]){const url=process.env.TRAIN_DISCORD_WEBHOOK_URL;if(!url)throw Error('Missing webhook secret');const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[],users:[...new Set(users.filter(Boolean))]}})});if(!res.ok)throw Error('Discord HTTP '+res.status);}
 async function main(){
 if(process.env.TRAIN_API_CHECK==='true'){await loadRegistrations();return;}
+if(process.env.TRAIN_PERSONAL_TEST==='true'){
+await loadRegistrations();
+const id=lookup('DSA v2');
+if(!id)throw Error('DSA v2 has no approved active registration');
+await send('🚂 **TEST ONLY — PERSONALIZED TRAIN REMINDER**\n<@'+id+'> — DSA v2\nThis is a notification test. No player action required.',[id]);
+console.log('Personalized test sent for DSA v2');
+return;
+}
 if(test){
 for(const train of [1,2]){
 const date=new Date(now);if(train===1)date.setUTCDate(date.getUTCDate()+1);
