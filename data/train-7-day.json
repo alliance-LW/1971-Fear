@@ -16,7 +16,8 @@
           "JohnnyW1ld",
           "H20MAN",
           "Keetja"
-        ]
+        ],
+        "rank": 1
       },
       "vip": {
         "primary": "TruPtGard",
@@ -25,7 +26,8 @@
           "JudgyJudy",
           "Archimedes X",
           "Big Meat BBQ"
-        ]
+        ],
+        "rank": 2
       }
     },
     {
@@ -37,7 +39,8 @@
           "Keetja",
           "JudgyJudy",
           "Archimedes X"
-        ]
+        ],
+        "rank": 3
       },
       "vip": {
         "primary": "H20MAN",
@@ -46,7 +49,8 @@
           "Big Meat BBQ",
           "Weeks304",
           "SandFOX"
-        ]
+        ],
+        "rank": 4
       }
     },
     {
@@ -58,7 +62,8 @@
           "Archimedes X",
           "Big Meat BBQ",
           "Weeks304"
-        ]
+        ],
+        "rank": 5
       },
       "vip": {
         "primary": "JudgyJudy",
@@ -67,7 +72,8 @@
           "SandFOX",
           "KConDuneReaper",
           "GoHuskers"
-        ]
+        ],
+        "rank": 6
       }
     },
     {
@@ -79,7 +85,8 @@
           "Weeks304",
           "SandFOX",
           "KConDuneReaper"
-        ]
+        ],
+        "rank": 7
       },
       "vip": {
         "primary": "Big Meat BBQ",
@@ -88,7 +95,8 @@
           "GoHuskers",
           "Katie1776",
           "JABALLS"
-        ]
+        ],
+        "rank": 8
       }
     },
     {
@@ -100,7 +108,8 @@
           "KConDuneReaper",
           "GoHuskers",
           "Katie1776"
-        ]
+        ],
+        "rank": 9
       },
       "vip": {
         "primary": "SandFOX",
@@ -109,7 +118,8 @@
           "JABALLS",
           "Crashley86",
           "Omn Setty"
-        ]
+        ],
+        "rank": 10
       }
     },
     {
@@ -121,7 +131,8 @@
           "Katie1776",
           "JABALLS",
           "Crashley86"
-        ]
+        ],
+        "rank": 11
       },
       "vip": {
         "primary": "GoHuskers",
@@ -130,7 +141,8 @@
           "Omn Setty",
           "BoostedT70",
           "LuckyCharms23"
-        ]
+        ],
+        "rank": 12
       }
     },
     {
@@ -142,7 +154,8 @@
           "Crashley86",
           "Omn Setty",
           "BoostedT70"
-        ]
+        ],
+        "rank": 13
       },
       "vip": {
         "primary": "JABALLS",
@@ -151,7 +164,8 @@
           "LuckyCharms23",
           "Super JuNiOr",
           "Dragonètte"
-        ]
+        ],
+        "rank": 14
       }
     }
   ]
