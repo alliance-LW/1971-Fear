@@ -306,10 +306,18 @@ async function generate() {
     );
   }
 
-  const weekStart = donationRows
-    .map(row => row.weekStart)
-    .sort()
-    .reverse()[0];
+  const scoringNow = new Date();
+  const scoringToday = scoringNow.toISOString().slice(0, 10);
+  const scoringDaysSinceMonday = (scoringNow.getUTCDay() + 6) % 7;
+
+  const weekStart = addDays(scoringToday,
+    -scoringDaysSinceMonday - (scoringNow.getUTCDay() === 0 ? 0 : 7));
+
+  if (!donationRows.some(row => row.weekStart === weekStart)) {
+    throw new Error(
+      `No donation data available for scoring week ${weekStart}`
+    );
+  }
 
   const weekEnd = addDays(weekStart, 6);
 
