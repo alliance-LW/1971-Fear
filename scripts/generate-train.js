@@ -465,7 +465,7 @@ async function generate() {
   );
 
   const normalizeName = value => String(value || "").replace(/\s+/g, " ").trim().toLowerCase();
-  const currentScheduleStart = weekEnd;
+  const currentScheduleStart = addDays(weekEnd, 1);
   const previousScheduleStart = addDays(currentScheduleStart, -7);
   const previousWeek = (history.weeks || []).find(item =>
     String(item.schedule_week || "").startsWith(previousScheduleStart + " to ")
@@ -706,7 +706,7 @@ async function generate() {
   const used = new Set([...ranked,...random].map(x=>x.name));
   const alternates = schedulePool.filter(x=>!used.has(x.name)&&!previousAssignments.has(normalizeName(x.name))).map(x=>x.name);
   const slot = x => ({primary:x.name,rank:schedulePool.indexOf(x)+1,score:x.final,selection:random.includes(x)?"random":"ranked",alternates:alternates.slice(0,3)});
-  const scheduleStart = weekEnd;
+  const scheduleStart = addDays(weekEnd, 1);
   const days = Array.from({length:7},(_,i)=>({
     date:addDays(scheduleStart,i),
     conductor:slot(i?ranked[i-1]:random[0]),
