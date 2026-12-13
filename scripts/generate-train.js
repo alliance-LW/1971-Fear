@@ -707,9 +707,16 @@ async function generate() {
   // The website only displays this committed result.
   // --------------------------------------------------
   const schedulePool = audit.filter(x => x.status === "ELIGIBLE").sort((a,b) => b.final-a.final);
-  const ranked = schedulePool.slice(0,24);
-  const randomPool = schedulePool.slice(24).filter(x => !previousAssignments.has(normalizeName(x.name)));
-  if (randomPool.length < 4) throw new Error("Need four eligible Sunday members outside top 24 and previous week.");
+  const rotationPool = schedulePool.filter(
+    x => !previousAssignments.has(normalizeName(x.name))
+  );
+
+  if (rotationPool.length < 28) {
+    throw new Error("Need at least 28 eligible members after previous-week cooldown.");
+  }
+
+  const ranked = rotationPool.slice(0,24);
+  const randomPool = rotationPool.slice(24);
   const random = Array.from({length:4},()=>randomPool.splice(crypto.randomInt(randomPool.length),1)[0]);
   const used = new Set([...ranked,...random].map(x=>x.name));
   const alternates = schedulePool.filter(x=>!used.has(x.name)&&!previousAssignments.has(normalizeName(x.name))).map(x=>x.name);
@@ -717,15 +724,18 @@ async function generate() {
   const scheduleStart = addDays(weekEnd, 1);
   const days = Array.from({length:7},(_,i)=>({
     date:addDays(scheduleStart,i),
-    conductor:slot(i?ranked[i-1]:random[0]),
-    vip:slot(i?ranked[i+11]:random[1]),
-    train2:{conductor:slot(i?ranked[i+5]:random[2]),vip:slot(i?ranked[i+17]:random[3])}
-  }));
+    conductor:slot(i<6?ranked[i]:random[0]),
+    vip:slot(i<6?ranked[i+12]:random[1]),
+    train2:{
+      conductor:slot(i<6?ranked[i+6]:random[2]),
+      vip:slot(i<6?ranked[i+18]:random[3])
+    }
+    }));
   const weeklySchedule = {
     schema_version: 1,
     status: "LOCKED",
     source: "FarmOps API via GitHub Actions",
-    selection_method: "70% VS / 30% Tech Donations; ranked Monday–Saturday; Sunday random outside top 24 and previous week.",
+    selection_method: "70% VS / 30% Tech Donations; previous-week assignments excluded from both trains; Monday–Saturday ranked; Sunday random from remaining eligible members.",
     source_week: `${weekStart} to ${weekEnd}`,
     schedule_week: `${scheduleStart} to ${addDays(scheduleStart, 6)}`,
     generated_at: new Date().toISOString(),
