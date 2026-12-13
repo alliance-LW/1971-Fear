@@ -2,56 +2,56 @@
   "schema_version": 1,
   "status": "LOCKED",
   "source": "FarmOps API via GitHub Actions",
-  "selection_method": "70% VS / 30% Tech Donations; ranked Monday–Saturday; Sunday random outside top 24 and previous week.",
+  "selection_method": "70% VS / 30% Tech Donations; previous-week assignments excluded from both trains; Monday–Saturday ranked; Sunday random from remaining eligible members.",
   "source_week": "2026-12-07 to 2026-12-13",
   "schedule_week": "2026-12-14 to 2026-12-20",
-  "generated_at": "2026-12-13T14:28:50.007Z",
+  "generated_at": "2026-12-13T14:40:50.756Z",
   "days": [
     {
       "date": "2026-12-14",
       "conductor": {
-        "primary": "Stinkyfield",
-        "rank": 50,
-        "score": 35.64,
-        "selection": "random",
+        "primary": "ElfieBrooke",
+        "rank": 1,
+        "score": 90.97,
+        "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "SpareParts709",
-        "rank": 53,
-        "score": 34.16,
-        "selection": "random",
+        "primary": "Pourdecisions",
+        "rank": 27,
+        "score": 43.73,
+        "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "VVVVvvvv",
-          "rank": 37,
-          "score": 39.64,
-          "selection": "random",
+          "primary": "LuckyCharms23",
+          "rank": 16,
+          "score": 49.44,
+          "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "xx Major Oliver xx",
-          "rank": 57,
-          "score": 32.84,
-          "selection": "random",
+          "primary": "Jancar777",
+          "rank": 34,
+          "score": 40.62,
+          "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
@@ -59,48 +59,48 @@
     {
       "date": "2026-12-15",
       "conductor": {
-        "primary": "ElfieBrooke",
-        "rank": 1,
-        "score": 90.97,
+        "primary": "Myosin",
+        "rank": 2,
+        "score": 83.59,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "DrWho10",
-        "rank": 13,
-        "score": 50.83,
+        "primary": "TomRhodes",
+        "rank": 28,
+        "score": 43.59,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "Super JuNiOr",
-          "rank": 7,
-          "score": 58.65,
+          "primary": "WpgLos",
+          "rank": 21,
+          "score": 46.85,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "JudgyJudy",
-          "rank": 19,
-          "score": 48.72,
+          "primary": "Commander MDK",
+          "rank": 35,
+          "score": 40,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
@@ -108,48 +108,48 @@
     {
       "date": "2026-12-16",
       "conductor": {
-        "primary": "Myosin",
-        "rank": 2,
-        "score": 83.59,
+        "primary": "Sniperbird",
+        "rank": 6,
+        "score": 61.18,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "McDirick",
-        "rank": 14,
-        "score": 50.71,
+        "primary": "Loudog90",
+        "rank": 30,
+        "score": 41.65,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "Crashley86",
-          "rank": 8,
-          "score": 57.18,
+          "primary": "FIREHEART10",
+          "rank": 22,
+          "score": 46.62,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "KConDuneReaper",
-          "rank": 20,
-          "score": 48.56,
+          "primary": "VVVVvvvv",
+          "rank": 37,
+          "score": 39.64,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
@@ -157,48 +157,48 @@
     {
       "date": "2026-12-17",
       "conductor": {
-        "primary": "JohnnyW1ld",
-        "rank": 3,
-        "score": 67.35,
+        "primary": "Crashley86",
+        "rank": 8,
+        "score": 57.18,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "H20MAN",
-        "rank": 15,
-        "score": 50.43,
+        "primary": "AchMeddeadterrorist",
+        "rank": 31,
+        "score": 41.54,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "Aro102",
-          "rank": 9,
-          "score": 56.28,
+          "primary": "Skiff1980",
+          "rank": 24,
+          "score": 45.45,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "WpgLos",
-          "rank": 21,
-          "score": 46.85,
+          "primary": "ghostdog203",
+          "rank": 38,
+          "score": 39.44,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
@@ -206,48 +206,48 @@
     {
       "date": "2026-12-18",
       "conductor": {
-        "primary": "Omn Setty",
-        "rank": 4,
-        "score": 63.24,
+        "primary": "Aro102",
+        "rank": 9,
+        "score": 56.28,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "LuckyCharms23",
-        "rank": 16,
-        "score": 49.44,
+        "primary": "LetBim",
+        "rank": 32,
+        "score": 41.2,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "KencityXX",
-          "rank": 10,
-          "score": 54.72,
+          "primary": "ssDewm",
+          "rank": 25,
+          "score": 45.13,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "FIREHEART10",
-          "rank": 22,
-          "score": 46.62,
+          "primary": "I LUV FARTS",
+          "rank": 39,
+          "score": 38.87,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
@@ -255,48 +255,48 @@
     {
       "date": "2026-12-19",
       "conductor": {
-        "primary": "SpyderBite",
-        "rank": 5,
-        "score": 61.59,
+        "primary": "KencityXX",
+        "rank": 10,
+        "score": 54.72,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "SandFOX",
-        "rank": 17,
-        "score": 49.43,
+        "primary": "BoostedT70",
+        "rank": 33,
+        "score": 41.08,
         "selection": "ranked",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "Rex LS7",
-          "rank": 11,
-          "score": 52.64,
+          "primary": "GRNDDGR",
+          "rank": 26,
+          "score": 44.78,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "JABALLS",
-          "rank": 23,
-          "score": 46.25,
+          "primary": "Ma7eruix",
+          "rank": 42,
+          "score": 38.1,
           "selection": "ranked",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
@@ -304,48 +304,48 @@
     {
       "date": "2026-12-20",
       "conductor": {
-        "primary": "Sniperbird",
-        "rank": 6,
-        "score": 61.18,
-        "selection": "ranked",
+        "primary": "commanderbigdawg",
+        "rank": 56,
+        "score": 32.84,
+        "selection": "random",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "BeFE",
-        "rank": 18,
-        "score": 49.2,
-        "selection": "ranked",
+        "primary": "Hybriddom1",
+        "rank": 70,
+        "score": 30.3,
+        "selection": "random",
         "alternates": [
-          "ssDewm",
-          "GRNDDGR",
-          "Pourdecisions"
+          "The War OWL",
+          "The GraveDigger",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "BriVado",
-          "rank": 12,
-          "score": 51.08,
-          "selection": "ranked",
+          "primary": "King Bubbah Jay",
+          "rank": 47,
+          "score": 37.23,
+          "selection": "random",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "Skiff1980",
-          "rank": 24,
-          "score": 45.45,
-          "selection": "ranked",
+          "primary": "IzyB3",
+          "rank": 67,
+          "score": 30.85,
+          "selection": "random",
           "alternates": [
-            "ssDewm",
-            "GRNDDGR",
-            "Pourdecisions"
+            "The War OWL",
+            "The GraveDigger",
+            "Drakarys726"
           ]
         }
       }
