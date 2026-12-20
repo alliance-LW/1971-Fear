@@ -3,8 +3,8 @@
   "status": "PROPOSED",
   "source": "FarmOps API",
   "alliance": "Havoc",
-  "week": "2026-12-07 to 2026-12-13",
-  "generated_at": "2026-12-13T14:40:50.756Z",
+  "week": "2026-12-14 to 2026-12-20",
+  "generated_at": "2026-12-20T14:15:21.408Z",
   "formula": {
     "minimum_donations": 30000,
     "vs_weight": 0.7,
@@ -24,24 +24,24 @@
     "cooldown": "Previous-week assignments are excluded from Sunday random selection."
   },
   "data_summary": {
-    "active_members": 97,
-    "eligible_members": 80
+    "active_members": 98,
+    "eligible_members": 79
   },
   "selections": {
     "conductor": {
-      "primary": "ElfieBrooke",
+      "primary": "Hybriddom1",
       "alternates": [
-        "Myosin",
         "JohnnyW1ld",
-        "Omn Setty"
+        "DubleDee",
+        "JABALLS"
       ]
     },
     "vip": {
-      "primary": "SpyderBite",
+      "primary": "Super JuNiOr",
       "alternates": [
-        "Sniperbird",
-        "Super JuNiOr",
-        "Crashley86"
+        "AshℲɒllǝn Angel",
+        "Rex LS7",
+        "KencityXX"
       ]
     }
   },
@@ -49,8 +49,8 @@
     {
       "name": "ArmyArmy",
       "status": "INELIGIBLE",
-      "vs": "38086567",
-      "donations": "19100",
+      "vs": "63429706",
+      "donations": "21850",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -58,8 +58,8 @@
     {
       "name": "BlindbEar",
       "status": "INELIGIBLE",
-      "vs": "109948301",
-      "donations": "24450",
+      "vs": "66931655",
+      "donations": "22500",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -67,8 +67,8 @@
     {
       "name": "CerealKillerrr",
       "status": "INELIGIBLE",
-      "vs": "1033230",
-      "donations": "0",
+      "vs": "66569050",
+      "donations": "15750",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -76,17 +76,17 @@
     {
       "name": "DSA v2",
       "status": "INELIGIBLE",
-      "vs": "44506753",
-      "donations": "16150",
+      "vs": "31895346",
+      "donations": "14400",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
     },
     {
-      "name": "El3vEnBaNg",
+      "name": "Dolly Dragonfruit",
       "status": "INELIGIBLE",
-      "vs": "66638280",
-      "donations": "22300",
+      "vs": "67770996",
+      "donations": "29350",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -94,8 +94,26 @@
     {
       "name": "Hogsyall",
       "status": "INELIGIBLE",
-      "vs": "48493859",
-      "donations": "18750",
+      "vs": "50502624",
+      "donations": "29400",
+      "reasons": [
+        "Below 30,000 weekly Tech Donations"
+      ]
+    },
+    {
+      "name": "IzyB3",
+      "status": "INELIGIBLE",
+      "vs": "47046419",
+      "donations": "28800",
+      "reasons": [
+        "Below 30,000 weekly Tech Donations"
+      ]
+    },
+    {
+      "name": "LetBim",
+      "status": "INELIGIBLE",
+      "vs": "81730125",
+      "donations": "26250",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -103,17 +121,8 @@
     {
       "name": "Lô Lô 95",
       "status": "INELIGIBLE",
-      "vs": "88588054",
-      "donations": "19600",
-      "reasons": [
-        "Below 30,000 weekly Tech Donations"
-      ]
-    },
-    {
-      "name": "Mil14",
-      "status": "INELIGIBLE",
-      "vs": "52519723",
-      "donations": "22050",
+      "vs": "104410886",
+      "donations": "18700",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -121,17 +130,17 @@
     {
       "name": "Mmarronn",
       "status": "INELIGIBLE",
-      "vs": "53628300",
-      "donations": "27550",
+      "vs": "38985165",
+      "donations": "28150",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
     },
     {
-      "name": "MsSoOverTheBS",
+      "name": "MoonMaiden",
       "status": "INELIGIBLE",
-      "vs": "28332550",
-      "donations": "24250",
+      "vs": "59807366",
+      "donations": "29750",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -139,8 +148,8 @@
     {
       "name": "NatManganoti",
       "status": "INELIGIBLE",
-      "vs": "46523114",
-      "donations": "19750",
+      "vs": "86613028",
+      "donations": "25000",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -148,8 +157,8 @@
     {
       "name": "Sasukitty",
       "status": "INELIGIBLE",
-      "vs": "50829143",
-      "donations": "25500",
+      "vs": "40669176",
+      "donations": "28650",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -157,8 +166,8 @@
     {
       "name": "TheWaffleHouse",
       "status": "INELIGIBLE",
-      "vs": "7592785",
-      "donations": "5500",
+      "vs": "808750",
+      "donations": "3150",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -166,8 +175,8 @@
     {
       "name": "Topzeira da guerra",
       "status": "INELIGIBLE",
-      "vs": "58538319",
-      "donations": "19900",
+      "vs": "108182885",
+      "donations": "23950",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -175,8 +184,17 @@
     {
       "name": "Underreview",
       "status": "INELIGIBLE",
-      "vs": "109885189",
-      "donations": "25150",
+      "vs": "26568902",
+      "donations": "0",
+      "reasons": [
+        "Below 30,000 weekly Tech Donations"
+      ]
+    },
+    {
+      "name": "VVVVvvvv",
+      "status": "INELIGIBLE",
+      "vs": "57177897",
+      "donations": "25300",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -184,8 +202,8 @@
     {
       "name": "Vordon888",
       "status": "INELIGIBLE",
-      "vs": "36216928",
-      "donations": "25850",
+      "vs": "44893138",
+      "donations": "25000",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -193,8 +211,8 @@
     {
       "name": "milllaaaaa",
       "status": "INELIGIBLE",
-      "vs": "50914378",
-      "donations": "16350",
+      "vs": "40166834",
+      "donations": "16600",
       "reasons": [
         "Below 30,000 weekly Tech Donations"
       ]
@@ -202,722 +220,713 @@
     {
       "name": "6 0 2 K",
       "status": "ELIGIBLE",
-      "vs": "75537221",
-      "donations": "41450",
-      "vs_normalized": 26.46,
-      "donation_normalized": 43.24,
-      "final": 31.49
+      "vs": "81401516",
+      "donations": "40200",
+      "vs_normalized": 39.6,
+      "donation_normalized": 42.67,
+      "final": 40.52
     },
     {
       "name": "AchMeddeadterrorist",
       "status": "ELIGIBLE",
-      "vs": "68248911",
-      "donations": "79250",
-      "vs_normalized": 23.91,
-      "donation_normalized": 82.68,
-      "final": 41.54
+      "vs": "66707672",
+      "donations": "71750",
+      "vs_normalized": 32.45,
+      "donation_normalized": 76.16,
+      "final": 45.56
     },
     {
       "name": "Archimedes X",
       "status": "ELIGIBLE",
-      "vs": "77738054",
-      "donations": "44000",
-      "vs_normalized": 27.23,
-      "donation_normalized": 45.9,
-      "final": 32.83
+      "vs": "76534487",
+      "donations": "45550",
+      "vs_normalized": 37.23,
+      "donation_normalized": 48.35,
+      "final": 40.57
     },
     {
       "name": "Aro102",
       "status": "ELIGIBLE",
-      "vs": "126262736",
-      "donations": "80900",
-      "vs_normalized": 44.23,
-      "donation_normalized": 84.4,
-      "final": 56.28
+      "vs": "57217584",
+      "donations": "46350",
+      "vs_normalized": 27.83,
+      "donation_normalized": 49.2,
+      "final": 34.24
     },
     {
       "name": "Ashallayn Darkmyr",
       "status": "ELIGIBLE",
-      "vs": "43411347",
-      "donations": "57950",
-      "vs_normalized": 15.2,
-      "donation_normalized": 60.45,
-      "final": 28.77
+      "vs": "72715605",
+      "donations": "65600",
+      "vs_normalized": 35.37,
+      "donation_normalized": 69.63,
+      "final": 45.65
     },
     {
       "name": "AshℲɒllǝn Angel",
       "status": "ELIGIBLE",
-      "vs": "112032854",
-      "donations": "48600",
-      "vs_normalized": 39.25,
-      "donation_normalized": 50.7,
-      "final": 42.69
+      "vs": "157051719",
+      "donations": "45000",
+      "vs_normalized": 76.4,
+      "donation_normalized": 47.77,
+      "final": 67.81
     },
     {
       "name": "BeFE",
       "status": "ELIGIBLE",
-      "vs": "110915265",
-      "donations": "70300",
-      "vs_normalized": 38.85,
-      "donation_normalized": 73.34,
-      "final": 49.2
+      "vs": "95664658",
+      "donations": "72300",
+      "vs_normalized": 46.54,
+      "donation_normalized": 76.75,
+      "final": 55.6
     },
     {
       "name": "Big Horse 96",
       "status": "ELIGIBLE",
-      "vs": "64293655",
-      "donations": "34700",
-      "vs_normalized": 22.52,
-      "donation_normalized": 36.2,
-      "final": 26.62
+      "vs": "53927042",
+      "donations": "34100",
+      "vs_normalized": 26.23,
+      "donation_normalized": 36.19,
+      "final": 29.22
     },
     {
       "name": "Big Meat BBQ",
       "status": "ELIGIBLE",
-      "vs": "93656674",
-      "donations": "47600",
-      "vs_normalized": 32.81,
-      "donation_normalized": 49.66,
-      "final": 37.86
+      "vs": "66794531",
+      "donations": "43200",
+      "vs_normalized": 32.49,
+      "donation_normalized": 45.85,
+      "final": 36.5
     },
     {
       "name": "Biohaz Queen",
       "status": "ELIGIBLE",
-      "vs": "73844160",
-      "donations": "46900",
-      "vs_normalized": 25.87,
-      "donation_normalized": 48.93,
-      "final": 32.79
+      "vs": "132140207",
+      "donations": "43700",
+      "vs_normalized": 64.28,
+      "donation_normalized": 46.39,
+      "final": 58.91
     },
     {
       "name": "BlackWidows",
       "status": "ELIGIBLE",
-      "vs": "42039798",
-      "donations": "53700",
-      "vs_normalized": 14.72,
-      "donation_normalized": 56.02,
-      "final": 27.11
+      "vs": "38461698",
+      "donations": "55800",
+      "vs_normalized": 18.71,
+      "donation_normalized": 59.23,
+      "final": 30.87
     },
     {
       "name": "BoostedT70",
       "status": "ELIGIBLE",
-      "vs": "94056435",
-      "donations": "57550",
-      "vs_normalized": 32.95,
-      "donation_normalized": 60.04,
-      "final": 41.08
+      "vs": "73511151",
+      "donations": "59450",
+      "vs_normalized": 35.76,
+      "donation_normalized": 63.11,
+      "final": 43.96
     },
     {
       "name": "BriVado",
       "status": "ELIGIBLE",
-      "vs": "106336752",
-      "donations": "79900",
-      "vs_normalized": 37.25,
-      "donation_normalized": 83.35,
-      "final": 51.08
+      "vs": "57706491",
+      "donations": "90400",
+      "vs_normalized": 28.07,
+      "donation_normalized": 95.96,
+      "final": 48.44
+    },
+    {
+      "name": "CRYING ON THE TOILET",
+      "status": "ELIGIBLE",
+      "vs": "51315798",
+      "donations": "48600",
+      "vs_normalized": 24.96,
+      "donation_normalized": 51.59,
+      "final": 32.95
     },
     {
       "name": "Commandant Chewie",
       "status": "ELIGIBLE",
-      "vs": "51805937",
-      "donations": "68750",
-      "vs_normalized": 18.15,
-      "donation_normalized": 71.72,
-      "final": 34.22
+      "vs": "44525011",
+      "donations": "69550",
+      "vs_normalized": 21.66,
+      "donation_normalized": 73.83,
+      "final": 37.31
     },
     {
       "name": "Commander MDK",
       "status": "ELIGIBLE",
-      "vs": "85651463",
-      "donations": "60700",
-      "vs_normalized": 30,
-      "donation_normalized": 63.32,
-      "final": 40
+      "vs": "64221210",
+      "donations": "66050",
+      "vs_normalized": 31.24,
+      "donation_normalized": 70.11,
+      "final": 42.9
     },
     {
       "name": "Crashley86",
       "status": "ELIGIBLE",
-      "vs": "150997851",
-      "donations": "64400",
-      "vs_normalized": 52.9,
-      "donation_normalized": 67.18,
-      "final": 57.18
+      "vs": "53197068",
+      "donations": "65300",
+      "vs_normalized": 25.88,
+      "donation_normalized": 69.32,
+      "final": 38.91
     },
     {
       "name": "Dalai Bagger",
       "status": "ELIGIBLE",
-      "vs": "109278280",
-      "donations": "41950",
-      "vs_normalized": 38.28,
-      "donation_normalized": 43.76,
-      "final": 39.92
+      "vs": "60978485",
+      "donations": "45300",
+      "vs_normalized": 29.66,
+      "donation_normalized": 48.08,
+      "final": 35.19
     },
     {
       "name": "DesertPrincessSnaggy",
       "status": "ELIGIBLE",
-      "vs": "97274438",
-      "donations": "34200",
-      "vs_normalized": 34.08,
-      "donation_normalized": 35.68,
-      "final": 34.56
-    },
-    {
-      "name": "Dolly Dragonfruit",
-      "status": "ELIGIBLE",
-      "vs": "92534382",
-      "donations": "36000",
-      "vs_normalized": 32.41,
-      "donation_normalized": 37.55,
-      "final": 33.95
+      "vs": "44796023",
+      "donations": "37400",
+      "vs_normalized": 21.79,
+      "donation_normalized": 39.7,
+      "final": 27.16
     },
     {
       "name": "DrWho10",
       "status": "ELIGIBLE",
-      "vs": "132193782",
-      "donations": "58850",
-      "vs_normalized": 46.31,
-      "donation_normalized": 61.39,
-      "final": 50.83
+      "vs": "130363173",
+      "donations": "48900",
+      "vs_normalized": 63.42,
+      "donation_normalized": 51.91,
+      "final": 59.97
     },
     {
       "name": "Dragonètte",
       "status": "ELIGIBLE",
-      "vs": "102862846",
-      "donations": "42550",
-      "vs_normalized": 36.03,
-      "donation_normalized": 44.39,
-      "final": 38.54
+      "vs": "77478035",
+      "donations": "39300",
+      "vs_normalized": 37.69,
+      "donation_normalized": 41.71,
+      "final": 38.9
     },
     {
       "name": "Drakarys726",
       "status": "ELIGIBLE",
-      "vs": "92898070",
-      "donations": "41700",
-      "vs_normalized": 32.54,
-      "donation_normalized": 43.5,
-      "final": 35.83
+      "vs": "82470013",
+      "donations": "38900",
+      "vs_normalized": 40.12,
+      "donation_normalized": 41.29,
+      "final": 40.47
     },
     {
       "name": "DubleDee",
       "status": "ELIGIBLE",
-      "vs": "76338121",
-      "donations": "43050",
-      "vs_normalized": 26.74,
-      "donation_normalized": 44.91,
-      "final": 32.19
+      "vs": "182650776",
+      "donations": "41750",
+      "vs_normalized": 88.86,
+      "donation_normalized": 44.32,
+      "final": 75.5
+    },
+    {
+      "name": "El3vEnBaNg",
+      "status": "ELIGIBLE",
+      "vs": "133452911",
+      "donations": "33050",
+      "vs_normalized": 64.92,
+      "donation_normalized": 35.08,
+      "final": 55.97
     },
     {
       "name": "ElfieBrooke",
       "status": "ELIGIBLE",
-      "vs": "285423868",
-      "donations": "67000",
-      "vs_normalized": 100,
-      "donation_normalized": 69.9,
-      "final": 90.97
+      "vs": "102582340",
+      "donations": "67100",
+      "vs_normalized": 49.9,
+      "donation_normalized": 71.23,
+      "final": 56.3
     },
     {
       "name": "Ember Dragon",
       "status": "ELIGIBLE",
-      "vs": "75682997",
-      "donations": "38750",
-      "vs_normalized": 26.51,
-      "donation_normalized": 40.42,
-      "final": 30.68
+      "vs": "106160809",
+      "donations": "36750",
+      "vs_normalized": 51.64,
+      "donation_normalized": 39.01,
+      "final": 47.85
     },
     {
       "name": "FIREHEART10",
       "status": "ELIGIBLE",
-      "vs": "113002579",
-      "donations": "60400",
-      "vs_normalized": 39.59,
-      "donation_normalized": 63.01,
-      "final": 46.62
+      "vs": "73303475",
+      "donations": "62000",
+      "vs_normalized": 35.66,
+      "donation_normalized": 65.81,
+      "final": 44.7
     },
     {
       "name": "GRNDDGR",
       "status": "ELIGIBLE",
-      "vs": "120985842",
-      "donations": "48300",
-      "vs_normalized": 42.38,
-      "donation_normalized": 50.39,
-      "final": 44.78
+      "vs": "95839753",
+      "donations": "51200",
+      "vs_normalized": 46.62,
+      "donation_normalized": 54.35,
+      "final": 48.94
     },
     {
       "name": "General dynamite",
       "status": "ELIGIBLE",
-      "vs": "68320360",
-      "donations": "44100",
-      "vs_normalized": 23.93,
-      "donation_normalized": 46,
-      "final": 30.55
+      "vs": "66644269",
+      "donations": "43000",
+      "vs_normalized": 32.42,
+      "donation_normalized": 45.64,
+      "final": 36.39
     },
     {
       "name": "GoHuskers",
       "status": "ELIGIBLE",
-      "vs": "75003605",
-      "donations": "42100",
-      "vs_normalized": 26.27,
-      "donation_normalized": 43.92,
-      "final": 31.56
+      "vs": "77124224",
+      "donations": "44600",
+      "vs_normalized": 37.52,
+      "donation_normalized": 47.34,
+      "final": 40.47
     },
     {
       "name": "H20MAN",
       "status": "ELIGIBLE",
-      "vs": "149243824",
-      "donations": "44200",
-      "vs_normalized": 52.28,
-      "donation_normalized": 46.11,
-      "final": 50.43
+      "vs": "116988148",
+      "donations": "42150",
+      "vs_normalized": 56.91,
+      "donation_normalized": 44.74,
+      "final": 53.26
     },
     {
       "name": "HoneyCakes",
       "status": "ELIGIBLE",
-      "vs": "49786877",
-      "donations": "44700",
-      "vs_normalized": 17.44,
-      "donation_normalized": 46.63,
-      "final": 26.2
+      "vs": "52880732",
+      "donations": "42200",
+      "vs_normalized": 25.72,
+      "donation_normalized": 44.79,
+      "final": 31.44
     },
     {
       "name": "Hybriddom1",
       "status": "ELIGIBLE",
-      "vs": "73842038",
-      "donations": "38950",
-      "vs_normalized": 25.87,
-      "donation_normalized": 40.63,
-      "final": 30.3
-    },
-    {
-      "name": "I LUV FARTS",
-      "status": "ELIGIBLE",
-      "vs": "82798983",
-      "donations": "59350",
-      "vs_normalized": 29,
-      "donation_normalized": 61.91,
-      "final": 38.87
-    },
-    {
-      "name": "IzyB3",
-      "status": "ELIGIBLE",
-      "vs": "72348256",
-      "donations": "41900",
-      "vs_normalized": 25.34,
-      "donation_normalized": 43.71,
-      "final": 30.85
+      "vs": "205545619",
+      "donations": "40350",
+      "vs_normalized": 100,
+      "donation_normalized": 42.83,
+      "final": 82.85
     },
     {
       "name": "JABALLS",
       "status": "ELIGIBLE",
-      "vs": "66259783",
-      "donations": "95850",
-      "vs_normalized": 23.21,
+      "vs": "126576766",
+      "donations": "94200",
+      "vs_normalized": 61.58,
       "donation_normalized": 100,
-      "final": 46.25
+      "final": 73.11
     },
     {
       "name": "JacksD7",
       "status": "ELIGIBLE",
-      "vs": "83639031",
-      "donations": "35000",
-      "vs_normalized": 29.3,
-      "donation_normalized": 36.51,
-      "final": 31.46
+      "vs": "55422359",
+      "donations": "36950",
+      "vs_normalized": 26.96,
+      "donation_normalized": 39.22,
+      "final": 30.64
     },
     {
       "name": "Jancar777",
       "status": "ELIGIBLE",
-      "vs": "95568867",
-      "donations": "54900",
-      "vs_normalized": 33.48,
-      "donation_normalized": 57.27,
-      "final": 40.62
+      "vs": "110690514",
+      "donations": "58500",
+      "vs_normalized": 53.85,
+      "donation_normalized": 62.1,
+      "final": 56.33
     },
     {
       "name": "JohnnyW1ld",
       "status": "ELIGIBLE",
-      "vs": "210107023",
-      "donations": "50550",
-      "vs_normalized": 73.61,
-      "donation_normalized": 52.73,
-      "final": 67.35
+      "vs": "176913417",
+      "donations": "69300",
+      "vs_normalized": 86.07,
+      "donation_normalized": 73.56,
+      "final": 82.32
     },
     {
       "name": "JonWucky",
       "status": "ELIGIBLE",
-      "vs": "74304546",
-      "donations": "35400",
-      "vs_normalized": 26.03,
-      "donation_normalized": 36.93,
-      "final": 29.3
+      "vs": "80259531",
+      "donations": "39700",
+      "vs_normalized": 39.04,
+      "donation_normalized": 42.14,
+      "final": 39.97
     },
     {
       "name": "JudgyJudy",
       "status": "ELIGIBLE",
-      "vs": "136464963",
-      "donations": "48750",
-      "vs_normalized": 47.81,
-      "donation_normalized": 50.86,
-      "final": 48.72
+      "vs": "81232484",
+      "donations": "43400",
+      "vs_normalized": 39.52,
+      "donation_normalized": 46.07,
+      "final": 41.48
     },
     {
       "name": "KConDuneReaper",
       "status": "ELIGIBLE",
-      "vs": "113548512",
-      "donations": "66200",
-      "vs_normalized": 39.78,
-      "donation_normalized": 69.06,
-      "final": 48.56
+      "vs": "111425527",
+      "donations": "69450",
+      "vs_normalized": 54.2,
+      "donation_normalized": 73.72,
+      "final": 60.06
     },
     {
       "name": "Katie1776",
       "status": "ELIGIBLE",
-      "vs": "69561007",
-      "donations": "67900",
-      "vs_normalized": 24.37,
-      "donation_normalized": 70.83,
-      "final": 38.31
+      "vs": "65558568",
+      "donations": "78050",
+      "vs_normalized": 31.89,
+      "donation_normalized": 82.85,
+      "final": 47.18
     },
     {
       "name": "Keetja",
       "status": "ELIGIBLE",
-      "vs": "92869403",
-      "donations": "46350",
-      "vs_normalized": 32.53,
-      "donation_normalized": 48.35,
-      "final": 37.28
+      "vs": "75765722",
+      "donations": "52250",
+      "vs_normalized": 36.86,
+      "donation_normalized": 55.46,
+      "final": 42.44
     },
     {
       "name": "KencityXX",
       "status": "ELIGIBLE",
-      "vs": "114299977",
-      "donations": "85300",
-      "vs_normalized": 40.04,
-      "donation_normalized": 88.99,
-      "final": 54.72
+      "vs": "107188140",
+      "donations": "82900",
+      "vs_normalized": 52.14,
+      "donation_normalized": 88,
+      "final": 62.9
     },
     {
       "name": "King Bubbah Jay",
       "status": "ELIGIBLE",
-      "vs": "79599765",
-      "donations": "56600",
-      "vs_normalized": 27.88,
-      "donation_normalized": 59.05,
-      "final": 37.23
+      "vs": "42824087",
+      "donations": "52600",
+      "vs_normalized": 20.83,
+      "donation_normalized": 55.83,
+      "final": 31.33
     },
     {
       "name": "LOKO1971",
       "status": "ELIGIBLE",
-      "vs": "50518457",
-      "donations": "60000",
-      "vs_normalized": 17.69,
-      "donation_normalized": 62.59,
-      "final": 31.16
-    },
-    {
-      "name": "LetBim",
-      "status": "ELIGIBLE",
-      "vs": "127058282",
-      "donations": "32100",
-      "vs_normalized": 44.51,
-      "donation_normalized": 33.48,
-      "final": 41.2
+      "vs": "30851522",
+      "donations": "40350",
+      "vs_normalized": 15,
+      "donation_normalized": 42.83,
+      "final": 23.35
     },
     {
       "name": "Loudog90",
       "status": "ELIGIBLE",
-      "vs": "93098907",
-      "donations": "60150",
-      "vs_normalized": 32.61,
-      "donation_normalized": 62.75,
-      "final": 41.65
+      "vs": "99200759",
+      "donations": "62750",
+      "vs_normalized": 48.26,
+      "donation_normalized": 66.61,
+      "final": 53.77
     },
     {
       "name": "LuckyCharms23",
       "status": "ELIGIBLE",
-      "vs": "96629045",
-      "donations": "82250",
-      "vs_normalized": 33.85,
-      "donation_normalized": 85.81,
-      "final": 49.44
+      "vs": "79645437",
+      "donations": "56700",
+      "vs_normalized": 38.74,
+      "donation_normalized": 60.19,
+      "final": 45.17
     },
     {
       "name": "MJArmy",
       "status": "ELIGIBLE",
-      "vs": "37204684",
-      "donations": "64200",
-      "vs_normalized": 13.03,
-      "donation_normalized": 66.97,
-      "final": 29.21
+      "vs": "60425140",
+      "donations": "68000",
+      "vs_normalized": 29.39,
+      "donation_normalized": 72.18,
+      "final": 42.23
     },
     {
       "name": "Ma7eruix",
       "status": "ELIGIBLE",
-      "vs": "103374005",
-      "donations": "40750",
-      "vs_normalized": 36.21,
-      "donation_normalized": 42.51,
-      "final": 38.1
+      "vs": "48162521",
+      "donations": "45450",
+      "vs_normalized": 23.43,
+      "donation_normalized": 48.24,
+      "final": 30.87
     },
     {
       "name": "McDirick",
       "status": "ELIGIBLE",
-      "vs": "150058647",
-      "donations": "44450",
-      "vs_normalized": 52.57,
-      "donation_normalized": 46.37,
-      "final": 50.71
+      "vs": "89474302",
+      "donations": "46800",
+      "vs_normalized": 43.53,
+      "donation_normalized": 49.68,
+      "final": 45.38
+    },
+    {
+      "name": "Mil14",
+      "status": "ELIGIBLE",
+      "vs": "132515403",
+      "donations": "40100",
+      "vs_normalized": 64.47,
+      "donation_normalized": 42.56,
+      "final": 57.9
+    },
+    {
+      "name": "MsSoOverTheBS",
+      "status": "ELIGIBLE",
+      "vs": "46010276",
+      "donations": "32100",
+      "vs_normalized": 22.38,
+      "donation_normalized": 34.07,
+      "final": 25.89
     },
     {
       "name": "Myosin",
       "status": "ELIGIBLE",
-      "vs": "278374741",
-      "donations": "48950",
-      "vs_normalized": 97.53,
-      "donation_normalized": 51.06,
-      "final": 83.59
+      "vs": "83584255",
+      "donations": "50500",
+      "vs_normalized": 40.66,
+      "donation_normalized": 53.6,
+      "final": 44.54
     },
     {
       "name": "Omn Setty",
       "status": "ELIGIBLE",
-      "vs": "193380742",
-      "donations": "50550",
-      "vs_normalized": 67.75,
-      "donation_normalized": 52.73,
-      "final": 63.24
+      "vs": "72165813",
+      "donations": "56450",
+      "vs_normalized": 35.1,
+      "donation_normalized": 59.92,
+      "final": 42.55
     },
     {
       "name": "Pourdecisions",
       "status": "ELIGIBLE",
-      "vs": "77194399",
-      "donations": "79250",
-      "vs_normalized": 27.04,
-      "donation_normalized": 82.68,
-      "final": 43.73
+      "vs": "66121833",
+      "donations": "78800",
+      "vs_normalized": 32.16,
+      "donation_normalized": 83.65,
+      "final": 47.61
     },
     {
       "name": "Pøison Ivy",
       "status": "ELIGIBLE",
-      "vs": "44703898",
-      "donations": "53350",
-      "vs_normalized": 15.66,
-      "donation_normalized": 55.65,
-      "final": 27.66
+      "vs": "34740875",
+      "donations": "44750",
+      "vs_normalized": 16.9,
+      "donation_normalized": 47.5,
+      "final": 26.08
     },
     {
       "name": "Rex LS7",
       "status": "ELIGIBLE",
-      "vs": "120258389",
-      "donations": "73950",
-      "vs_normalized": 42.13,
-      "donation_normalized": 77.15,
-      "final": 52.64
+      "vs": "131433028",
+      "donations": "70400",
+      "vs_normalized": 63.94,
+      "donation_normalized": 74.73,
+      "final": 67.18
     },
     {
       "name": "SSStealth",
       "status": "ELIGIBLE",
-      "vs": "64094460",
-      "donations": "35900",
-      "vs_normalized": 22.45,
-      "donation_normalized": 37.45,
-      "final": 26.95
+      "vs": "46989756",
+      "donations": "35800",
+      "vs_normalized": 22.86,
+      "donation_normalized": 38,
+      "final": 27.4
     },
     {
       "name": "Sammy828",
       "status": "ELIGIBLE",
-      "vs": "59893508",
-      "donations": "40400",
-      "vs_normalized": 20.98,
-      "donation_normalized": 42.14,
-      "final": 27.33
+      "vs": "41286935",
+      "donations": "38000",
+      "vs_normalized": 20.08,
+      "donation_normalized": 40.33,
+      "final": 26.15
     },
     {
       "name": "SandFOX",
       "status": "ELIGIBLE",
-      "vs": "139194039",
-      "donations": "48900",
-      "vs_normalized": 48.76,
-      "donation_normalized": 51.01,
-      "final": 49.43
+      "vs": "77252792",
+      "donations": "46400",
+      "vs_normalized": 37.58,
+      "donation_normalized": 49.25,
+      "final": 41.08
     },
     {
       "name": "Skiff1980",
       "status": "ELIGIBLE",
-      "vs": "107500341",
-      "donations": "61000",
-      "vs_normalized": 37.66,
-      "donation_normalized": 63.64,
-      "final": 45.45
+      "vs": "109296737",
+      "donations": "65000",
+      "vs_normalized": 53.17,
+      "donation_normalized": 69,
+      "final": 57.92
     },
     {
       "name": "Sniperbird",
       "status": "ELIGIBLE",
-      "vs": "173024153",
-      "donations": "59900",
-      "vs_normalized": 60.62,
-      "donation_normalized": 62.49,
-      "final": 61.18
+      "vs": "66523891",
+      "donations": "63450",
+      "vs_normalized": 32.36,
+      "donation_normalized": 67.35,
+      "final": 42.86
     },
     {
       "name": "SpareParts709",
       "status": "ELIGIBLE",
-      "vs": "71129825",
-      "donations": "53400",
-      "vs_normalized": 24.92,
-      "donation_normalized": 55.71,
-      "final": 34.16
+      "vs": "56594346",
+      "donations": "54500",
+      "vs_normalized": 27.53,
+      "donation_normalized": 57.85,
+      "final": 36.63
     },
     {
       "name": "SpyderBite",
       "status": "ELIGIBLE",
-      "vs": "150258480",
-      "donations": "79050",
-      "vs_normalized": 52.64,
-      "donation_normalized": 82.47,
-      "final": 61.59
+      "vs": "73015004",
+      "donations": "69550",
+      "vs_normalized": 35.52,
+      "donation_normalized": 73.83,
+      "final": 47.01
     },
     {
       "name": "Stinkyfield",
       "status": "ELIGIBLE",
-      "vs": "86241966",
-      "donations": "46300",
-      "vs_normalized": 30.21,
-      "donation_normalized": 48.3,
-      "final": 35.64
+      "vs": "42100175",
+      "donations": "55400",
+      "vs_normalized": 20.48,
+      "donation_normalized": 58.81,
+      "final": 31.98
     },
     {
       "name": "Stoked3",
       "status": "ELIGIBLE",
-      "vs": "43095617",
-      "donations": "38100",
-      "vs_normalized": 15.09,
-      "donation_normalized": 39.74,
-      "final": 22.48
+      "vs": "58213997",
+      "donations": "46400",
+      "vs_normalized": 28.32,
+      "donation_normalized": 49.25,
+      "final": 34.6
     },
     {
       "name": "Super JuNiOr",
       "status": "ELIGIBLE",
-      "vs": "177574227",
-      "donations": "48250",
-      "vs_normalized": 62.21,
-      "donation_normalized": 50.33,
-      "final": 58.65
+      "vs": "160101238",
+      "donations": "46000",
+      "vs_normalized": 77.89,
+      "donation_normalized": 48.83,
+      "final": 69.17
     },
     {
       "name": "The GraveDigger",
       "status": "ELIGIBLE",
-      "vs": "91631358",
-      "donations": "47750",
-      "vs_normalized": 32.1,
-      "donation_normalized": 49.81,
-      "final": 37.41
+      "vs": "114138388",
+      "donations": "55000",
+      "vs_normalized": 55.52,
+      "donation_normalized": 58.38,
+      "final": 56.38
     },
     {
       "name": "The War OWL",
       "status": "ELIGIBLE",
-      "vs": "70725436",
-      "donations": "65400",
-      "vs_normalized": 24.77,
-      "donation_normalized": 68.23,
-      "final": 37.81
+      "vs": "60461022",
+      "donations": "64500",
+      "vs_normalized": 29.41,
+      "donation_normalized": 68.47,
+      "final": 41.13
     },
     {
       "name": "TomRhodes",
       "status": "ELIGIBLE",
-      "vs": "113561346",
-      "donations": "50300",
-      "vs_normalized": 39.78,
-      "donation_normalized": 52.47,
-      "final": 43.59
+      "vs": "96996498",
+      "donations": "44300",
+      "vs_normalized": 47.18,
+      "donation_normalized": 47.02,
+      "final": 47.13
     },
     {
       "name": "TruPtGard",
       "status": "ELIGIBLE",
-      "vs": "83961570",
-      "donations": "53000",
-      "vs_normalized": 29.41,
-      "donation_normalized": 55.29,
-      "final": 37.17
-    },
-    {
-      "name": "VVVVvvvv",
-      "status": "ELIGIBLE",
-      "vs": "119781670",
-      "donations": "32800",
-      "vs_normalized": 41.96,
-      "donation_normalized": 34.22,
-      "final": 39.64
+      "vs": "67449956",
+      "donations": "50700",
+      "vs_normalized": 32.81,
+      "donation_normalized": 53.82,
+      "final": 39.11
     },
     {
       "name": "Weeks304",
       "status": "ELIGIBLE",
-      "vs": "85212358",
-      "donations": "37100",
-      "vs_normalized": 29.85,
-      "donation_normalized": 38.7,
-      "final": 32.51
+      "vs": "56204796",
+      "donations": "39200",
+      "vs_normalized": 27.34,
+      "donation_normalized": 41.61,
+      "final": 31.62
     },
     {
       "name": "WpgLos",
       "status": "ELIGIBLE",
-      "vs": "111032375",
-      "donations": "62700",
-      "vs_normalized": 38.9,
-      "donation_normalized": 65.41,
-      "final": 46.85
+      "vs": "81895970",
+      "donations": "74150",
+      "vs_normalized": 39.84,
+      "donation_normalized": 78.71,
+      "final": 51.5
     },
     {
       "name": "Wrecktangle27",
       "status": "ELIGIBLE",
-      "vs": "83070254",
-      "donations": "44000",
-      "vs_normalized": 29.1,
-      "donation_normalized": 45.9,
-      "final": 34.14
+      "vs": "65949648",
+      "donations": "39250",
+      "vs_normalized": 32.08,
+      "donation_normalized": 41.66,
+      "final": 34.95
     },
     {
       "name": "commanderbigdawg",
       "status": "ELIGIBLE",
-      "vs": "84728700",
-      "donations": "38550",
-      "vs_normalized": 29.68,
-      "donation_normalized": 40.21,
-      "final": 32.84
+      "vs": "81062282",
+      "donations": "32750",
+      "vs_normalized": 39.43,
+      "donation_normalized": 34.76,
+      "final": 38.03
     },
     {
       "name": "ghostdog203",
       "status": "ELIGIBLE",
-      "vs": "102189725",
-      "donations": "45950",
-      "vs_normalized": 35.8,
-      "donation_normalized": 47.93,
-      "final": 39.44
+      "vs": "60226155",
+      "donations": "45850",
+      "vs_normalized": 29.3,
+      "donation_normalized": 48.67,
+      "final": 35.11
     },
     {
       "name": "olerobbyrobs",
       "status": "ELIGIBLE",
-      "vs": "79493754",
-      "donations": "37650",
-      "vs_normalized": 27.85,
-      "donation_normalized": 39.28,
-      "final": 31.28
+      "vs": "45944275",
+      "donations": "42150",
+      "vs_normalized": 22.35,
+      "donation_normalized": 44.74,
+      "final": 29.07
     },
     {
       "name": "ssDewm",
       "status": "ELIGIBLE",
-      "vs": "86551682",
-      "donations": "76400",
-      "vs_normalized": 30.32,
-      "donation_normalized": 79.7,
-      "final": 45.13
+      "vs": "89522622",
+      "donations": "63050",
+      "vs_normalized": 43.55,
+      "donation_normalized": 66.93,
+      "final": 50.56
     },
     {
       "name": "xx Major Oliver xx",
       "status": "ELIGIBLE",
-      "vs": "91540175",
-      "donations": "33200",
-      "vs_normalized": 32.07,
-      "donation_normalized": 34.63,
-      "final": 32.84
+      "vs": "62630436",
+      "donations": "33800",
+      "vs_normalized": 30.47,
+      "donation_normalized": 35.88,
+      "final": 32.09
     }
   ]
 }
