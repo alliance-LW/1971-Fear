@@ -5,7 +5,7 @@
   "selection_method": "70% VS / 30% Tech Donations; previous-week assignments excluded from both trains; Monday–Saturday ranked; Sunday random from remaining eligible members.",
   "source_week": "2026-12-14 to 2026-12-20",
   "schedule_week": "2026-12-21 to 2026-12-27",
-  "generated_at": "2026-12-20T14:15:21.408Z",
+  "generated_at": "2026-12-20T17:42:27.238Z",
   "days": [
     {
       "date": "2026-12-21",
@@ -15,43 +15,43 @@
         "score": 82.32,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
-        "primary": "BeFE",
+        "primary": "El3vEnBaNg",
         "rank": 18,
-        "score": 55.6,
+        "score": 55.97,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "KConDuneReaper",
+          "primary": "DrWho10",
           "rank": 9,
-          "score": 60.06,
+          "score": 60.64,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
-          "primary": "Ashallayn Darkmyr",
-          "rank": 30,
-          "score": 45.65,
+          "primary": "SpyderBite",
+          "rank": 31,
+          "score": 47.01,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
@@ -64,9 +64,9 @@
         "score": 75.5,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
@@ -75,32 +75,32 @@
         "score": 53.26,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "DrWho10",
+          "primary": "KConDuneReaper",
           "rank": 10,
-          "score": 59.97,
+          "score": 60.06,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
           "primary": "McDirick",
           "rank": 32,
-          "score": 45.38,
+          "score": 45.64,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
@@ -113,20 +113,20 @@
         "score": 73.11,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
         "primary": "BriVado",
         "rank": 24,
-        "score": 48.44,
+        "score": 49.23,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
@@ -136,20 +136,20 @@
           "score": 58.91,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
           "primary": "Omn Setty",
-          "rank": 39,
-          "score": 42.55,
+          "rank": 37,
+          "score": 43.13,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
@@ -162,43 +162,43 @@
         "score": 69.17,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
         "primary": "Ember Dragon",
         "rank": 25,
-        "score": 47.85,
+        "score": 49.06,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
         "conductor": {
           "primary": "Mil14",
-          "rank": 13,
-          "score": 57.9,
+          "rank": 12,
+          "score": 58.79,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
-          "primary": "Keetja",
+          "primary": "MJArmy",
           "rank": 40,
-          "score": 42.44,
+          "score": 42.53,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
@@ -208,46 +208,46 @@
       "conductor": {
         "primary": "AshℲɒllǝn Angel",
         "rank": 6,
-        "score": 67.81,
+        "score": 68.25,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
         "primary": "Katie1776",
-        "rank": 27,
-        "score": 47.18,
+        "rank": 26,
+        "score": 48.59,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "The GraveDigger",
+          "primary": "BeFE",
           "rank": 14,
-          "score": 56.38,
+          "score": 56.59,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
-          "primary": "MJArmy",
+          "primary": "Keetja",
           "rank": 41,
-          "score": 42.23,
+          "score": 42.44,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
@@ -257,46 +257,46 @@
       "conductor": {
         "primary": "Rex LS7",
         "rank": 7,
-        "score": 67.18,
+        "score": 68.04,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
-        "primary": "SpyderBite",
+        "primary": "Ashallayn Darkmyr",
         "rank": 29,
-        "score": 47.01,
+        "score": 47.24,
         "selection": "ranked",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "El3vEnBaNg",
+          "primary": "The GraveDigger",
           "rank": 17,
-          "score": 55.97,
+          "score": 56.38,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
-          "primary": "JudgyJudy",
+          "primary": "Archimedes X",
           "rank": 42,
-          "score": 41.48,
+          "score": 41.57,
           "selection": "ranked",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
@@ -304,48 +304,48 @@
     {
       "date": "2026-12-27",
       "conductor": {
-        "primary": "Archimedes X",
-        "rank": 45,
-        "score": 40.57,
+        "primary": "JacksD7",
+        "rank": 73,
+        "score": 30.64,
         "selection": "random",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "vip": {
-        "primary": "GoHuskers",
-        "rank": 48,
-        "score": 40.47,
+        "primary": "SpareParts709",
+        "rank": 54,
+        "score": 37.61,
         "selection": "random",
         "alternates": [
-          "The War OWL",
-          "SandFOX",
-          "6 0 2 K"
+          "Drakarys726",
+          "JudgyJudy",
+          "SandFOX"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "LOKO1971",
-          "rank": 79,
-          "score": 23.35,
+          "primary": "Stoked3",
+          "rank": 60,
+          "score": 35.16,
           "selection": "random",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         },
         "vip": {
-          "primary": "Weeks304",
-          "rank": 66,
-          "score": 31.62,
+          "primary": "olerobbyrobs",
+          "rank": 75,
+          "score": 29.07,
           "selection": "random",
           "alternates": [
-            "The War OWL",
-            "SandFOX",
-            "6 0 2 K"
+            "Drakarys726",
+            "JudgyJudy",
+            "SandFOX"
           ]
         }
       }
