@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T17:42:27.212Z",
+  "generated_at": "2026-12-21T04:44:29.976Z",
   "alliance": "Havoc",
   "members": [
     {
@@ -188,6 +188,9 @@
     },
     {
       "name": "MoonMaiden"
+    },
+    {
+      "name": "MrBeasT"
     },
     {
       "name": "MsSoOverTheBS"
