@@ -3,349 +3,349 @@
   "status": "LOCKED",
   "source": "FarmOps API via GitHub Actions",
   "selection_method": "70% VS / 30% Tech Donations; previous-week assignments excluded from both trains; Monday–Saturday ranked; Sunday random from remaining eligible members.",
-  "source_week": "2026-12-14 to 2026-12-20",
-  "schedule_week": "2026-12-21 to 2026-12-27",
-  "generated_at": "2026-12-20T17:42:27.238Z",
+  "source_week": "2026-12-21 to 2026-12-27",
+  "schedule_week": "2026-12-28 to 2027-01-03",
+  "generated_at": "2026-12-27T18:26:41.045Z",
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "conductor": {
-        "primary": "JohnnyW1ld",
-        "rank": 2,
-        "score": 82.32,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "vip": {
-        "primary": "El3vEnBaNg",
-        "rank": 18,
-        "score": 55.97,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "train2": {
-        "conductor": {
-          "primary": "DrWho10",
-          "rank": 9,
-          "score": 60.64,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        },
-        "vip": {
-          "primary": "SpyderBite",
-          "rank": 31,
-          "score": 47.01,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "conductor": {
-        "primary": "DubleDee",
-        "rank": 3,
-        "score": 75.5,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "vip": {
-        "primary": "H20MAN",
-        "rank": 20,
-        "score": 53.26,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "train2": {
-        "conductor": {
-          "primary": "KConDuneReaper",
-          "rank": 10,
-          "score": 60.06,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        },
-        "vip": {
-          "primary": "McDirick",
-          "rank": 32,
-          "score": 45.64,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "conductor": {
-        "primary": "JABALLS",
-        "rank": 4,
-        "score": 73.11,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "vip": {
-        "primary": "BriVado",
-        "rank": 24,
-        "score": 49.23,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "train2": {
-        "conductor": {
-          "primary": "Biohaz Queen",
-          "rank": 11,
-          "score": 58.91,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        },
-        "vip": {
-          "primary": "Omn Setty",
-          "rank": 37,
-          "score": 43.13,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "conductor": {
-        "primary": "Super JuNiOr",
-        "rank": 5,
-        "score": 69.17,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "vip": {
-        "primary": "Ember Dragon",
-        "rank": 25,
-        "score": 49.06,
-        "selection": "ranked",
-        "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
-        ]
-      },
-      "train2": {
-        "conductor": {
-          "primary": "Mil14",
-          "rank": 12,
-          "score": 58.79,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        },
-        "vip": {
-          "primary": "MJArmy",
-          "rank": 40,
-          "score": 42.53,
-          "selection": "ranked",
-          "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "conductor": {
-        "primary": "AshℲɒllǝn Angel",
+        "primary": "KencityXX",
         "rank": 6,
-        "score": 68.25,
+        "score": 71.3,
         "selection": "ranked",
         "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "Katie1776",
-        "rank": 26,
-        "score": 48.59,
+        "primary": "Skiff1980",
+        "rank": 21,
+        "score": 47.72,
         "selection": "ranked",
         "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "BeFE",
-          "rank": 14,
-          "score": 56.59,
+          "primary": "Sammy828",
+          "rank": 15,
+          "score": 53.45,
           "selection": "ranked",
           "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "Keetja",
-          "rank": 41,
-          "score": 42.44,
+          "primary": "Loudog90",
+          "rank": 31,
+          "score": 43.96,
           "selection": "ranked",
           "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
           ]
         }
       }
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-29",
       "conductor": {
-        "primary": "Rex LS7",
+        "primary": "6 0 2 K",
         "rank": 7,
-        "score": 68.04,
+        "score": 63.52,
         "selection": "ranked",
         "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "Ashallayn Darkmyr",
-        "rank": 29,
-        "score": 47.24,
+        "primary": "FIREHEART10",
+        "rank": 22,
+        "score": 47.71,
         "selection": "ranked",
         "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "The GraveDigger",
-          "rank": 17,
-          "score": 56.38,
+          "primary": "Commander MDK",
+          "rank": 16,
+          "score": 52.11,
           "selection": "ranked",
           "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "Archimedes X",
-          "rank": 42,
-          "score": 41.57,
+          "primary": "Crashley86",
+          "rank": 32,
+          "score": 43.74,
           "selection": "ranked",
           "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
           ]
         }
       }
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-30",
       "conductor": {
-        "primary": "JacksD7",
-        "rank": 73,
-        "score": 30.64,
-        "selection": "random",
+        "primary": "AchMeddeadterrorist",
+        "rank": 8,
+        "score": 61.02,
+        "selection": "ranked",
         "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
         ]
       },
       "vip": {
-        "primary": "SpareParts709",
-        "rank": 54,
-        "score": 37.61,
-        "selection": "random",
+        "primary": "Pourdecisions",
+        "rank": 27,
+        "score": 45.54,
+        "selection": "ranked",
         "alternates": [
-          "Drakarys726",
-          "JudgyJudy",
-          "SandFOX"
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
         ]
       },
       "train2": {
         "conductor": {
-          "primary": "Stoked3",
-          "rank": 60,
-          "score": 35.16,
-          "selection": "random",
+          "primary": "Wrecktangle27",
+          "rank": 17,
+          "score": 51.69,
+          "selection": "ranked",
           "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
           ]
         },
         "vip": {
-          "primary": "olerobbyrobs",
-          "rank": 75,
-          "score": 29.07,
+          "primary": "The War OWL",
+          "rank": 33,
+          "score": 42.89,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "conductor": {
+        "primary": "MoonMaiden",
+        "rank": 9,
+        "score": 57.58,
+        "selection": "ranked",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "vip": {
+        "primary": "LuckyCharms23",
+        "rank": 28,
+        "score": 44.67,
+        "selection": "ranked",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "train2": {
+        "conductor": {
+          "primary": "LeadedMistress",
+          "rank": 18,
+          "score": 49.79,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        },
+        "vip": {
+          "primary": "GRNDDGR",
+          "rank": 34,
+          "score": 42.72,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "conductor": {
+        "primary": "Sniperbird",
+        "rank": 10,
+        "score": 56.26,
+        "selection": "ranked",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "vip": {
+        "primary": "commanderbigdawg",
+        "rank": 29,
+        "score": 44.32,
+        "selection": "ranked",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "train2": {
+        "conductor": {
+          "primary": "General dynamite",
+          "rank": 19,
+          "score": 48.75,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        },
+        "vip": {
+          "primary": "LetBim",
+          "rank": 35,
+          "score": 42.68,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "conductor": {
+        "primary": "JudgyJudy",
+        "rank": 14,
+        "score": 53.75,
+        "selection": "ranked",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "vip": {
+        "primary": "TruPtGard",
+        "rank": 30,
+        "score": 44.09,
+        "selection": "ranked",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "train2": {
+        "conductor": {
+          "primary": "Commandant Chewie",
+          "rank": 20,
+          "score": 48.16,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        },
+        "vip": {
+          "primary": "DesertPrincessSnaggy",
+          "rank": 36,
+          "score": 42.34,
+          "selection": "ranked",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "conductor": {
+        "primary": "LOKO1971",
+        "rank": 57,
+        "score": 33.9,
+        "selection": "random",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "vip": {
+        "primary": "Dolly Dragonfruit",
+        "rank": 55,
+        "score": 34.66,
+        "selection": "random",
+        "alternates": [
+          "Jancar777",
+          "ghostdog203",
+          "Drakarys726"
+        ]
+      },
+      "train2": {
+        "conductor": {
+          "primary": "GoHuskers",
+          "rank": 46,
+          "score": 37.8,
           "selection": "random",
           "alternates": [
-            "Drakarys726",
-            "JudgyJudy",
-            "SandFOX"
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
+          ]
+        },
+        "vip": {
+          "primary": "Vordon888",
+          "rank": 81,
+          "score": 23.12,
+          "selection": "random",
+          "alternates": [
+            "Jancar777",
+            "ghostdog203",
+            "Drakarys726"
           ]
         }
       }
