@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T05:26:54.262Z",
+  "generated_at": "2026-12-29T06:29:34.991Z",
   "alliance": "Havoc",
   "members": [
     {
@@ -260,6 +260,9 @@
     },
     {
       "name": "TruPtGard"
+    },
+    {
+      "name": "UkrainianPrince Red"
     },
     {
       "name": "Underreview"
